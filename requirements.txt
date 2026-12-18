@@ -1,0 +1,8 @@
+# Core libraries imported by the MNIST and Gaussian mixture experiments.
+# Package versions will be recorded with the original training environment.
+numpy
+scipy
+scikit-learn
+matplotlib
+torch
+torchvision
