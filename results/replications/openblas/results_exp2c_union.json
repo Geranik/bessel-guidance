@@ -1,0 +1,2104 @@
+{
+ "A": {
+  "cost": {
+   "Bessel drift": 1420.14,
+   "union": 1420.0,
+   "one-step": 1140.0,
+   "fluctuation": 1420.0,
+   "Bessel drift, no gradient": 1140.14
+  },
+  "neq": {
+   "union|25": 25,
+   "union|50": 50,
+   "one-step|25": 31,
+   "one-step|50": 62
+  },
+  "N_hon": 4000,
+  "N_spoiled": 4000,
+  "thresholds": {
+   "25": {
+    "one-step": 2.0719475705481147,
+    "fluctuation": 4.0343352490797,
+    "Bessel drift": 2.0281481828211114,
+    "Bessel drift, no gradient": 2.1004747095125085,
+    "union": 0.02646176911544228
+   },
+   "31": {
+    "one-step": 2.226168436021302,
+    "fluctuation": 4.348866142011706,
+    "Bessel drift": 2.10102434447582,
+    "Bessel drift, no gradient": 2.353988616842824,
+    "union": 0.026486756621689155
+   },
+   "50": {
+    "one-step": 2.0830267763029533,
+    "fluctuation": 5.473526533320896,
+    "Bessel drift": 2.239705562246256,
+    "Bessel drift, no gradient": 2.49812492442676,
+    "union": 0.02646176911544228
+   },
+   "62": {
+    "one-step": 2.3784107162004213,
+    "fluctuation": 5.918552434798516,
+    "Bessel drift": 2.2267572902923156,
+    "Bessel drift, no gradient": 2.6660387179690788,
+    "union": 0.02646176911544228
+   }
+  },
+  "calibrated": {
+   "honest|one-step|25": {
+    "rate": 0.05,
+    "ci": [
+     0.02555029000021357,
+     0.09555204298481587
+    ],
+    "groups": 160
+   },
+   "honest|fluctuation|25": {
+    "rate": 0.06875,
+    "ci": [
+     0.03881901944217292,
+     0.11890404966848031
+    ],
+    "groups": 160
+   },
+   "honest|Bessel drift|25": {
+    "rate": 0.0875,
+    "ci": [
+     0.052836307068052514,
+     0.14150749816822447
+    ],
+    "groups": 160
+   },
+   "honest|Bessel drift, no gradient|25": {
+    "rate": 0.08125,
+    "ci": [
+     0.04809535567378416,
+     0.13404153752061826
+    ],
+    "groups": 160
+   },
+   "honest|union|25": {
+    "rate": 0.05625,
+    "ci": [
+     0.029871962307707264,
+     0.10343728271919676
+    ],
+    "groups": 160
+   },
+   "overconfident (x1.25 logits)|one-step|25": {
+    "rate": 0.8375,
+    "ci": [
+     0.7725461426123724,
+     0.8866271076488556
+    ],
+    "groups": 160
+   },
+   "overconfident (x1.25 logits)|fluctuation|25": {
+    "rate": 0.55625,
+    "ci": [
+     0.47884358379731345,
+     0.6310186245795579
+    ],
+    "groups": 160
+   },
+   "overconfident (x1.25 logits)|Bessel drift|25": {
+    "rate": 0.85625,
+    "ci": [
+     0.793529970004945,
+     0.9022640163819067
+    ],
+    "groups": 160
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|25": {
+    "rate": 0.90625,
+    "ci": [
+     0.8510867768996389,
+     0.9423625058222096
+    ],
+    "groups": 160
+   },
+   "overconfident (x1.25 logits)|union|25": {
+    "rate": 0.8125,
+    "ci": [
+     0.7449590373864503,
+     0.8653865647072791
+    ],
+    "groups": 160
+   },
+   "small values, big gradients|one-step|25": {
+    "rate": 0.05625,
+    "ci": [
+     0.029871962307707264,
+     0.10343728271919676
+    ],
+    "groups": 160
+   },
+   "small values, big gradients|fluctuation|25": {
+    "rate": 1.0,
+    "ci": [
+     0.9765529633499672,
+     1.0
+    ],
+    "groups": 160
+   },
+   "small values, big gradients|Bessel drift|25": {
+    "rate": 1.0,
+    "ci": [
+     0.9765529633499672,
+     1.0
+    ],
+    "groups": 160
+   },
+   "small values, big gradients|Bessel drift, no gradient|25": {
+    "rate": 0.21875,
+    "ci": [
+     0.1617005549052376,
+     0.28898840321040575
+    ],
+    "groups": 160
+   },
+   "small values, big gradients|union|25": {
+    "rate": 1.0,
+    "ci": [
+     0.9765529633499672,
+     1.0
+    ],
+    "groups": 160
+   },
+   "honest|one-step|31": {
+    "rate": 0.023255813953488372,
+    "ci": [
+     0.00793999360511028,
+     0.06614523270953815
+    ],
+    "groups": 129
+   },
+   "honest|fluctuation|31": {
+    "rate": 0.046511627906976744,
+    "ci": [
+     0.021488293026176247,
+     0.09776350761458688
+    ],
+    "groups": 129
+   },
+   "honest|Bessel drift|31": {
+    "rate": 0.06201550387596899,
+    "ci": [
+     0.031755775023967675,
+     0.1176070751675386
+    ],
+    "groups": 129
+   },
+   "honest|Bessel drift, no gradient|31": {
+    "rate": 0.03875968992248062,
+    "ci": [
+     0.01666725738662231,
+     0.08752901847876926
+    ],
+    "groups": 129
+   },
+   "honest|union|31": {
+    "rate": 0.023255813953488372,
+    "ci": [
+     0.00793999360511028,
+     0.06614523270953815
+    ],
+    "groups": 129
+   },
+   "overconfident (x1.25 logits)|one-step|31": {
+    "rate": 0.875968992248062,
+    "ci": [
+     0.8079987914377506,
+     0.9221941601677707
+    ],
+    "groups": 129
+   },
+   "overconfident (x1.25 logits)|fluctuation|31": {
+    "rate": 0.6666666666666666,
+    "ci": [
+     0.5815375061875019,
+     0.7421562764829868
+    ],
+    "groups": 129
+   },
+   "overconfident (x1.25 logits)|Bessel drift|31": {
+    "rate": 0.8992248062015504,
+    "ci": [
+     0.835202307119764,
+     0.940157218811872
+    ],
+    "groups": 129
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|31": {
+    "rate": 0.9302325581395349,
+    "ci": [
+     0.8727173615261294,
+     0.9628642635069926
+    ],
+    "groups": 129
+   },
+   "overconfident (x1.25 logits)|union|31": {
+    "rate": 0.8604651162790697,
+    "ci": [
+     0.7902013464266863,
+     0.9098805556280917
+    ],
+    "groups": 129
+   },
+   "small values, big gradients|one-step|31": {
+    "rate": 0.031007751937984496,
+    "ci": [
+     0.012122842184807997,
+     0.077017908905212
+    ],
+    "groups": 129
+   },
+   "small values, big gradients|fluctuation|31": {
+    "rate": 1.0,
+    "ci": [
+     0.9710813480114663,
+     0.9999999999999999
+    ],
+    "groups": 129
+   },
+   "small values, big gradients|Bessel drift|31": {
+    "rate": 1.0,
+    "ci": [
+     0.9710813480114663,
+     0.9999999999999999
+    ],
+    "groups": 129
+   },
+   "small values, big gradients|Bessel drift, no gradient|31": {
+    "rate": 0.16279069767441862,
+    "ci": [
+     0.10900955524451719,
+     0.23607511702681952
+    ],
+    "groups": 129
+   },
+   "small values, big gradients|union|31": {
+    "rate": 1.0,
+    "ci": [
+     0.9710813480114663,
+     0.9999999999999999
+    ],
+    "groups": 129
+   },
+   "honest|one-step|50": {
+    "rate": 0.05,
+    "ci": [
+     0.01961323712729557,
+     0.121624525510822
+    ],
+    "groups": 80
+   },
+   "honest|fluctuation|50": {
+    "rate": 0.05,
+    "ci": [
+     0.01961323712729557,
+     0.121624525510822
+    ],
+    "groups": 80
+   },
+   "honest|Bessel drift|50": {
+    "rate": 0.05,
+    "ci": [
+     0.01961323712729557,
+     0.121624525510822
+    ],
+    "groups": 80
+   },
+   "honest|Bessel drift, no gradient|50": {
+    "rate": 0.0375,
+    "ci": [
+     0.012834336300788757,
+     0.10454891974394322
+    ],
+    "groups": 80
+   },
+   "honest|union|50": {
+    "rate": 0.05,
+    "ci": [
+     0.01961323712729557,
+     0.121624525510822
+    ],
+    "groups": 80
+   },
+   "overconfident (x1.25 logits)|one-step|50": {
+    "rate": 0.9625,
+    "ci": [
+     0.8954510802560568,
+     0.9871656636992113
+    ],
+    "groups": 80
+   },
+   "overconfident (x1.25 logits)|fluctuation|50": {
+    "rate": 0.875,
+    "ci": [
+     0.7849700281693438,
+     0.9306651696322249
+    ],
+    "groups": 80
+   },
+   "overconfident (x1.25 logits)|Bessel drift|50": {
+    "rate": 0.9875,
+    "ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "groups": 80
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|50": {
+    "rate": 1.0,
+    "ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "groups": 80
+   },
+   "overconfident (x1.25 logits)|union|50": {
+    "rate": 0.9625,
+    "ci": [
+     0.8954510802560568,
+     0.9871656636992113
+    ],
+    "groups": 80
+   },
+   "small values, big gradients|one-step|50": {
+    "rate": 0.0375,
+    "ci": [
+     0.012834336300788757,
+     0.10454891974394322
+    ],
+    "groups": 80
+   },
+   "small values, big gradients|fluctuation|50": {
+    "rate": 1.0,
+    "ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "groups": 80
+   },
+   "small values, big gradients|Bessel drift|50": {
+    "rate": 1.0,
+    "ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "groups": 80
+   },
+   "small values, big gradients|Bessel drift, no gradient|50": {
+    "rate": 0.2875,
+    "ci": [
+     0.19986786008396254,
+     0.3946055278284818
+    ],
+    "groups": 80
+   },
+   "small values, big gradients|union|50": {
+    "rate": 1.0,
+    "ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "groups": 80
+   },
+   "honest|one-step|62": {
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.056626022971156334
+    ],
+    "groups": 64
+   },
+   "honest|fluctuation|62": {
+    "rate": 0.046875,
+    "ci": [
+     0.016068725432185196,
+     0.12899860788542522
+    ],
+    "groups": 64
+   },
+   "honest|Bessel drift|62": {
+    "rate": 0.0625,
+    "ci": [
+     0.024570803674792932,
+     0.14997696642496888
+    ],
+    "groups": 64
+   },
+   "honest|Bessel drift, no gradient|62": {
+    "rate": 0.046875,
+    "ci": [
+     0.016068725432185196,
+     0.12899860788542522
+    ],
+    "groups": 64
+   },
+   "honest|union|62": {
+    "rate": 0.015625,
+    "ci": [
+     0.0027634707504014047,
+     0.08334298900290629
+    ],
+    "groups": 64
+   },
+   "overconfident (x1.25 logits)|one-step|62": {
+    "rate": 0.984375,
+    "ci": [
+     0.9166570109970937,
+     0.9972365292495986
+    ],
+    "groups": 64
+   },
+   "overconfident (x1.25 logits)|fluctuation|62": {
+    "rate": 0.921875,
+    "ci": [
+     0.8298024712135222,
+     0.9661693219045645
+    ],
+    "groups": 64
+   },
+   "overconfident (x1.25 logits)|Bessel drift|62": {
+    "rate": 1.0,
+    "ci": [
+     0.9433739770288436,
+     1.0
+    ],
+    "groups": 64
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|62": {
+    "rate": 1.0,
+    "ci": [
+     0.9433739770288436,
+     1.0
+    ],
+    "groups": 64
+   },
+   "overconfident (x1.25 logits)|union|62": {
+    "rate": 0.96875,
+    "ci": [
+     0.8930250611770575,
+     0.9913880422874833
+    ],
+    "groups": 64
+   },
+   "small values, big gradients|one-step|62": {
+    "rate": 0.03125,
+    "ci": [
+     0.00861195771251659,
+     0.10697493882294247
+    ],
+    "groups": 64
+   },
+   "small values, big gradients|fluctuation|62": {
+    "rate": 1.0,
+    "ci": [
+     0.9433739770288436,
+     1.0
+    ],
+    "groups": 64
+   },
+   "small values, big gradients|Bessel drift|62": {
+    "rate": 1.0,
+    "ci": [
+     0.9433739770288436,
+     1.0
+    ],
+    "groups": 64
+   },
+   "small values, big gradients|Bessel drift, no gradient|62": {
+    "rate": 0.3125,
+    "ci": [
+     0.21230909502265743,
+     0.43392566359152623
+    ],
+    "groups": 64
+   },
+   "small values, big gradients|union|62": {
+    "rate": 1.0,
+    "ci": [
+     0.9433739770288436,
+     1.0
+    ],
+    "groups": 64
+   }
+  },
+  "pairs": {
+   "overconfident (x1.25 logits)|25|union|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 0.85625,
+     "other": 0.8125,
+     "diff": 0.04375,
+     "ci": [
+      -0.01875,
+      0.10625
+     ],
+     "fpr_drift": 0.0875,
+     "fpr_other": 0.05625,
+     "groups": 160
+    },
+    "matched": {
+     "drift": 0.81875,
+     "other": 0.81875,
+     "diff": 0.0,
+     "ci": [
+      -0.11890624999999999,
+      0.0875
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 160
+    }
+   },
+   "overconfident (x1.25 logits)|25|union|equal": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 0.85625,
+     "other": 0.8125,
+     "diff": 0.04375,
+     "ci": [
+      -0.01875,
+      0.10625
+     ],
+     "fpr_drift": 0.0875,
+     "fpr_other": 0.05625,
+     "groups": 160
+    },
+    "matched": {
+     "drift": 0.81875,
+     "other": 0.81875,
+     "diff": 0.0,
+     "ci": [
+      -0.1125,
+      0.08125
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 160
+    }
+   },
+   "overconfident (x1.25 logits)|25|one-step|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 0.85625,
+     "other": 0.8375,
+     "diff": 0.01875,
+     "ci": [
+      -0.0375,
+      0.08125
+     ],
+     "fpr_drift": 0.0875,
+     "fpr_other": 0.05,
+     "groups": 160
+    },
+    "matched": {
+     "drift": 0.81875,
+     "other": 0.85,
+     "diff": -0.03125,
+     "ci": [
+      -0.10625,
+      0.125
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 160
+    }
+   },
+   "overconfident (x1.25 logits)|25|one-step|equal": {
+    "n_other": 31,
+    "calibrated": {
+     "drift": 0.875968992248062,
+     "other": 0.875968992248062,
+     "diff": 0.0,
+     "ci": [
+      -0.06976744186046512,
+      0.062209302325580335
+     ],
+     "fpr_drift": 0.046511627906976744,
+     "fpr_other": 0.023255813953488372,
+     "groups": 129
+    },
+    "matched": {
+     "drift": 0.875968992248062,
+     "other": 0.8914728682170543,
+     "diff": -0.015503875968992248,
+     "ci": [
+      -0.10852713178294573,
+      0.06201550387596899
+     ],
+     "honest_groups": 129,
+     "spoiled_groups": 129
+    }
+   },
+   "overconfident (x1.25 logits)|25|Bessel drift, no gradient|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 0.85625,
+     "other": 0.90625,
+     "diff": -0.05,
+     "ci": [
+      -0.0875,
+      -0.0125
+     ],
+     "fpr_drift": 0.0875,
+     "fpr_other": 0.08125,
+     "groups": 160
+    },
+    "matched": {
+     "drift": 0.81875,
+     "other": 0.8625,
+     "diff": -0.04375,
+     "ci": [
+      -0.10625,
+      0.03125
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 160
+    }
+   },
+   "overconfident (x1.25 logits)|50|union|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 0.9875,
+     "other": 0.9625,
+     "diff": 0.025,
+     "ci": [
+      -0.025,
+      0.075
+     ],
+     "fpr_drift": 0.05,
+     "fpr_other": 0.05,
+     "groups": 80
+    },
+    "matched": {
+     "drift": 0.9875,
+     "other": 0.9625,
+     "diff": 0.025,
+     "ci": [
+      -0.1,
+      0.0625
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 80
+    }
+   },
+   "overconfident (x1.25 logits)|50|union|equal": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 0.9875,
+     "other": 0.9625,
+     "diff": 0.025,
+     "ci": [
+      -0.025,
+      0.075
+     ],
+     "fpr_drift": 0.05,
+     "fpr_other": 0.05,
+     "groups": 80
+    },
+    "matched": {
+     "drift": 0.9875,
+     "other": 0.9625,
+     "diff": 0.025,
+     "ci": [
+      -0.1,
+      0.0625
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 80
+    }
+   },
+   "overconfident (x1.25 logits)|50|one-step|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 0.9875,
+     "other": 0.9625,
+     "diff": 0.025,
+     "ci": [
+      -0.0125,
+      0.075
+     ],
+     "fpr_drift": 0.05,
+     "fpr_other": 0.05,
+     "groups": 80
+    },
+    "matched": {
+     "drift": 0.9875,
+     "other": 0.9625,
+     "diff": 0.025,
+     "ci": [
+      -0.07531249999999998,
+      0.075
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 80
+    }
+   },
+   "overconfident (x1.25 logits)|50|one-step|equal": {
+    "n_other": 62,
+    "calibrated": {
+     "drift": 0.96875,
+     "other": 0.984375,
+     "diff": -0.015625,
+     "ci": [
+      -0.0625,
+      0.03125
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.0,
+     "groups": 64
+    },
+    "matched": {
+     "drift": 0.96875,
+     "other": 0.984375,
+     "diff": -0.015625,
+     "ci": [
+      -0.09375,
+      0.03125
+     ],
+     "honest_groups": 64,
+     "spoiled_groups": 64
+    }
+   },
+   "overconfident (x1.25 logits)|50|Bessel drift, no gradient|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 0.9875,
+     "other": 1.0,
+     "diff": -0.0125,
+     "ci": [
+      -0.0375,
+      0.0
+     ],
+     "fpr_drift": 0.05,
+     "fpr_other": 0.0375,
+     "groups": 80
+    },
+    "matched": {
+     "drift": 0.9875,
+     "other": 1.0,
+     "diff": -0.0125,
+     "ci": [
+      -0.075,
+      0.0
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 80
+    }
+   },
+   "small values, big gradients|25|union|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "fpr_drift": 0.0875,
+     "fpr_other": 0.05625,
+     "groups": 160
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 160
+    }
+   },
+   "small values, big gradients|25|union|equal": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "fpr_drift": 0.0875,
+     "fpr_other": 0.05625,
+     "groups": 160
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 160
+    }
+   },
+   "small values, big gradients|25|one-step|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.05625,
+     "diff": 0.94375,
+     "ci": [
+      0.90625,
+      0.975
+     ],
+     "fpr_drift": 0.0875,
+     "fpr_other": 0.05,
+     "groups": 160
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.08125,
+     "diff": 0.91875,
+     "ci": [
+      0.85625,
+      0.9875
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 160
+    }
+   },
+   "small values, big gradients|25|one-step|equal": {
+    "n_other": 31,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.031007751937984496,
+     "diff": 0.9689922480620154,
+     "ci": [
+      0.937984496124031,
+      0.9922480620155039
+     ],
+     "fpr_drift": 0.046511627906976744,
+     "fpr_other": 0.023255813953488372,
+     "groups": 129
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.05426356589147287,
+     "diff": 0.9457364341085271,
+     "ci": [
+      0.8992248062015504,
+      0.9844961240310077
+     ],
+     "honest_groups": 129,
+     "spoiled_groups": 129
+    }
+   },
+   "small values, big gradients|25|Bessel drift, no gradient|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.21875,
+     "diff": 0.78125,
+     "ci": [
+      0.71875,
+      0.84375
+     ],
+     "fpr_drift": 0.0875,
+     "fpr_other": 0.08125,
+     "groups": 160
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.1375,
+     "diff": 0.8625,
+     "ci": [
+      0.7125,
+      0.95
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 160
+    }
+   },
+   "small values, big gradients|50|union|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "fpr_drift": 0.05,
+     "fpr_other": 0.05,
+     "groups": 80
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 80
+    }
+   },
+   "small values, big gradients|50|union|equal": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "fpr_drift": 0.05,
+     "fpr_other": 0.05,
+     "groups": 80
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 80
+    }
+   },
+   "small values, big gradients|50|one-step|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.0375,
+     "diff": 0.9625,
+     "ci": [
+      0.9125,
+      1.0
+     ],
+     "fpr_drift": 0.05,
+     "fpr_other": 0.05,
+     "groups": 80
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.0375,
+     "diff": 0.9625,
+     "ci": [
+      0.8125,
+      1.0
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 80
+    }
+   },
+   "small values, big gradients|50|one-step|equal": {
+    "n_other": 62,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.03125,
+     "diff": 0.96875,
+     "ci": [
+      0.921875,
+      1.0
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.0,
+     "groups": 64
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.109375,
+     "diff": 0.890625,
+     "ci": [
+      0.765234375,
+      0.96875
+     ],
+     "honest_groups": 64,
+     "spoiled_groups": 64
+    }
+   },
+   "small values, big gradients|50|Bessel drift, no gradient|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.2875,
+     "diff": 0.7125,
+     "ci": [
+      0.6,
+      0.8125
+     ],
+     "fpr_drift": 0.05,
+     "fpr_other": 0.0375,
+     "groups": 80
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.3375,
+     "diff": 0.6625,
+     "ci": [
+      0.3875,
+      0.975
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 80
+    }
+   }
+  }
+ },
+ "B": {
+  "cost": {
+   "Bessel drift": 1420.0,
+   "union": 1560.0,
+   "one-step": 1560.0,
+   "fluctuation": 1560.0,
+   "Bessel drift, no gradient": 1420.0
+  },
+  "neq": {
+   "union|25": 23,
+   "union|50": 46,
+   "one-step|25": 23,
+   "one-step|50": 46
+  },
+  "N_hon": 4000,
+  "N_spoiled": 3000,
+  "thresholds": {
+   "23": {
+    "one-step": 2.046773754814949,
+    "fluctuation": 2.2410477708659973,
+    "Bessel drift": 2.0632651340887618,
+    "Bessel drift, no gradient": 2.0409971581340036,
+    "union": 0.025987006496751622
+   },
+   "25": {
+    "one-step": 1.9407361730614805,
+    "fluctuation": 2.325662288081464,
+    "Bessel drift": 1.9458795329031142,
+    "Bessel drift, no gradient": 2.084463178508876,
+    "union": 0.02798600699650175
+   },
+   "46": {
+    "one-step": 2.1352414988048687,
+    "fluctuation": 2.6373015092623944,
+    "Bessel drift": 2.1450965815170893,
+    "Bessel drift, no gradient": 2.2847884285392435,
+    "union": 0.025987006496751622
+   },
+   "50": {
+    "one-step": 1.9855267659264697,
+    "fluctuation": 2.631232729381297,
+    "Bessel drift": 2.0030718858230823,
+    "Bessel drift, no gradient": 2.1743159124061453,
+    "union": 0.026486756621689155
+   }
+  },
+  "calibrated": {
+   "honest|one-step|23": {
+    "rate": 0.04046242774566474,
+    "ci": [
+     0.019735695662096785,
+     0.08115459259586966
+    ],
+    "groups": 173
+   },
+   "honest|fluctuation|23": {
+    "rate": 0.06358381502890173,
+    "ci": [
+     0.03587138643311279,
+     0.11025712631501887
+    ],
+    "groups": 173
+   },
+   "honest|Bessel drift|23": {
+    "rate": 0.028901734104046242,
+    "ci": [
+     0.012406768562089943,
+     0.0658644074507939
+    ],
+    "groups": 173
+   },
+   "honest|Bessel drift, no gradient|23": {
+    "rate": 0.04046242774566474,
+    "ci": [
+     0.019735695662096785,
+     0.08115459259586966
+    ],
+    "groups": 173
+   },
+   "honest|union|23": {
+    "rate": 0.06358381502890173,
+    "ci": [
+     0.03587138643311279,
+     0.11025712631501887
+    ],
+    "groups": 173
+   },
+   "overconfident (x1.25 logits)|one-step|23": {
+    "rate": 0.5461538461538461,
+    "ci": [
+     0.4604711849762164,
+     0.6291870378782622
+    ],
+    "groups": 130
+   },
+   "overconfident (x1.25 logits)|fluctuation|23": {
+    "rate": 0.23846153846153847,
+    "ci": [
+     0.17338273546709032,
+     0.31855400169086356
+    ],
+    "groups": 130
+   },
+   "overconfident (x1.25 logits)|Bessel drift|23": {
+    "rate": 0.5538461538461539,
+    "ci": [
+     0.4680699077833656,
+     0.6365313522135263
+    ],
+    "groups": 130
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|23": {
+    "rate": 0.5615384615384615,
+    "ci": [
+     0.47568843959701845,
+     0.6438558575422866
+    ],
+    "groups": 130
+   },
+   "overconfident (x1.25 logits)|union|23": {
+    "rate": 0.5230769230769231,
+    "ci": [
+     0.4377930468307173,
+     0.6070360645965222
+    ],
+    "groups": 130
+   },
+   "small values, big gradients|one-step|23": {
+    "rate": 0.03076923076923077,
+    "ci": [
+     0.01202908970364043,
+     0.07644564460915917
+    ],
+    "groups": 130
+   },
+   "small values, big gradients|fluctuation|23": {
+    "rate": 1.0,
+    "ci": [
+     0.9712974142568529,
+     1.0
+    ],
+    "groups": 130
+   },
+   "small values, big gradients|Bessel drift|23": {
+    "rate": 1.0,
+    "ci": [
+     0.9712974142568529,
+     1.0
+    ],
+    "groups": 130
+   },
+   "small values, big gradients|Bessel drift, no gradient|23": {
+    "rate": 0.5076923076923077,
+    "ci": [
+     0.42277206871603834,
+     0.5921709684263747
+    ],
+    "groups": 130
+   },
+   "small values, big gradients|union|23": {
+    "rate": 1.0,
+    "ci": [
+     0.9712974142568529,
+     1.0
+    ],
+    "groups": 130
+   },
+   "honest|one-step|25": {
+    "rate": 0.0375,
+    "ci": [
+     0.01729768727039704,
+     0.0793908216308832
+    ],
+    "groups": 160
+   },
+   "honest|fluctuation|25": {
+    "rate": 0.06875,
+    "ci": [
+     0.03881901944217292,
+     0.11890404966848031
+    ],
+    "groups": 160
+   },
+   "honest|Bessel drift|25": {
+    "rate": 0.03125,
+    "ci": [
+     0.013420318754525096,
+     0.07106127810488057
+    ],
+    "groups": 160
+   },
+   "honest|Bessel drift, no gradient|25": {
+    "rate": 0.03125,
+    "ci": [
+     0.013420318754525096,
+     0.07106127810488057
+    ],
+    "groups": 160
+   },
+   "honest|union|25": {
+    "rate": 0.04375,
+    "ci": [
+     0.02135133953480136,
+     0.08754408140835349
+    ],
+    "groups": 160
+   },
+   "overconfident (x1.25 logits)|one-step|25": {
+    "rate": 0.5416666666666666,
+    "ci": [
+     0.4526080815617851,
+     0.6281402291835539
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|fluctuation|25": {
+    "rate": 0.3,
+    "ci": [
+     0.22525501338672319,
+     0.38715309503564865
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|Bessel drift|25": {
+    "rate": 0.55,
+    "ci": [
+     0.46081381811060756,
+     0.6360841547837995
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|25": {
+    "rate": 0.5416666666666666,
+    "ci": [
+     0.4526080815617851,
+     0.6281402291835539
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|union|25": {
+    "rate": 0.5333333333333333,
+    "ci": [
+     0.4444262910579696,
+     0.6201723575383017
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|one-step|25": {
+    "rate": 0.06666666666666667,
+    "ci": [
+     0.03416489747129058,
+     0.12605267077718166
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|fluctuation|25": {
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|Bessel drift|25": {
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|Bessel drift, no gradient|25": {
+    "rate": 0.575,
+    "ci": [
+     0.4855758824815893,
+     0.6597710768600213
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|union|25": {
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ],
+    "groups": 120
+   },
+   "honest|one-step|46": {
+    "rate": 0.046511627906976744,
+    "ci": [
+     0.01823367317295907,
+     0.11357163750717128
+    ],
+    "groups": 86
+   },
+   "honest|fluctuation|46": {
+    "rate": 0.12790697674418605,
+    "ci": [
+     0.07294546819879526,
+     0.21468965851310656
+    ],
+    "groups": 86
+   },
+   "honest|Bessel drift|46": {
+    "rate": 0.05813953488372093,
+    "ci": [
+     0.02508656569078512,
+     0.12898014727959828
+    ],
+    "groups": 86
+   },
+   "honest|Bessel drift, no gradient|46": {
+    "rate": 0.046511627906976744,
+    "ci": [
+     0.01823367317295907,
+     0.11357163750717128
+    ],
+    "groups": 86
+   },
+   "honest|union|46": {
+    "rate": 0.08139534883720931,
+    "ci": [
+     0.0399859229859802,
+     0.15860359456490936
+    ],
+    "groups": 86
+   },
+   "overconfident (x1.25 logits)|one-step|46": {
+    "rate": 0.6307692307692307,
+    "ci": [
+     0.5092359303460251,
+     0.7377077781093274
+    ],
+    "groups": 65
+   },
+   "overconfident (x1.25 logits)|fluctuation|46": {
+    "rate": 0.46153846153846156,
+    "ci": [
+     0.34590137149936684,
+     0.5814681260137647
+    ],
+    "groups": 65
+   },
+   "overconfident (x1.25 logits)|Bessel drift|46": {
+    "rate": 0.6461538461538462,
+    "ci": [
+     0.5247488020503202,
+     0.7512471073997797
+    ],
+    "groups": 65
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|46": {
+    "rate": 0.6923076923076923,
+    "ci": [
+     0.5720212794770567,
+     0.7911312329572853
+    ],
+    "groups": 65
+   },
+   "overconfident (x1.25 logits)|union|46": {
+    "rate": 0.6307692307692307,
+    "ci": [
+     0.5092359303460251,
+     0.7377077781093274
+    ],
+    "groups": 65
+   },
+   "small values, big gradients|one-step|46": {
+    "rate": 0.046153846153846156,
+    "ci": [
+     0.01581955358590327,
+     0.12714051706904955
+    ],
+    "groups": 65
+   },
+   "small values, big gradients|fluctuation|46": {
+    "rate": 1.0,
+    "ci": [
+     0.9441965323292892,
+     0.9999999999999999
+    ],
+    "groups": 65
+   },
+   "small values, big gradients|Bessel drift|46": {
+    "rate": 1.0,
+    "ci": [
+     0.9441965323292892,
+     0.9999999999999999
+    ],
+    "groups": 65
+   },
+   "small values, big gradients|Bessel drift, no gradient|46": {
+    "rate": 0.8615384615384616,
+    "ci": [
+     0.7573167852534054,
+     0.9254099381231576
+    ],
+    "groups": 65
+   },
+   "small values, big gradients|union|46": {
+    "rate": 1.0,
+    "ci": [
+     0.9441965323292892,
+     0.9999999999999999
+    ],
+    "groups": 65
+   },
+   "honest|one-step|50": {
+    "rate": 0.05,
+    "ci": [
+     0.01961323712729557,
+     0.121624525510822
+    ],
+    "groups": 80
+   },
+   "honest|fluctuation|50": {
+    "rate": 0.0875,
+    "ci": [
+     0.04303145464743989,
+     0.1697698277708346
+    ],
+    "groups": 80
+   },
+   "honest|Bessel drift|50": {
+    "rate": 0.0375,
+    "ci": [
+     0.012834336300788757,
+     0.10454891974394322
+    ],
+    "groups": 80
+   },
+   "honest|Bessel drift, no gradient|50": {
+    "rate": 0.075,
+    "ci": [
+     0.03482477485108787,
+     0.15412200097380097
+    ],
+    "groups": 80
+   },
+   "honest|union|50": {
+    "rate": 0.1,
+    "ci": [
+     0.05154699917768554,
+     0.18510878983397458
+    ],
+    "groups": 80
+   },
+   "overconfident (x1.25 logits)|one-step|50": {
+    "rate": 0.7666666666666667,
+    "ci": [
+     0.6456348865960799,
+     0.8556056838156894
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|fluctuation|50": {
+    "rate": 0.48333333333333334,
+    "ci": [
+     0.3617484128577001,
+     0.6069240514915643
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|Bessel drift|50": {
+    "rate": 0.7666666666666667,
+    "ci": [
+     0.6456348865960799,
+     0.8556056838156894
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|50": {
+    "rate": 0.7833333333333333,
+    "ci": [
+     0.6637973165265748,
+     0.8687707895359299
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|union|50": {
+    "rate": 0.7333333333333333,
+    "ci": [
+     0.6099104639810865,
+     0.8286750351292115
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|one-step|50": {
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.009189126490150246,
+     0.11363987528925378
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|fluctuation|50": {
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|Bessel drift|50": {
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|Bessel drift, no gradient|50": {
+    "rate": 0.8833333333333333,
+    "ci": [
+     0.7782097940014187,
+     0.9423235259654995
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|union|50": {
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ],
+    "groups": 60
+   }
+  },
+  "pairs": {
+   "overconfident (x1.25 logits)|25|union|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 0.55,
+     "other": 0.5333333333333333,
+     "diff": 0.016666666666666666,
+     "ci": [
+      -0.05,
+      0.08333333333333333
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.04375,
+     "groups": 120
+    },
+    "matched": {
+     "drift": 0.6,
+     "other": 0.5583333333333333,
+     "diff": 0.041666666666666664,
+     "ci": [
+      -0.09166666666666666,
+      0.09166666666666666
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 120
+    }
+   },
+   "overconfident (x1.25 logits)|25|union|equal": {
+    "n_other": 23,
+    "calibrated": {
+     "drift": 0.55,
+     "other": 0.49166666666666664,
+     "diff": 0.058333333333333334,
+     "ci": [
+      -0.016666666666666666,
+      0.125
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.025,
+     "groups": 120
+    },
+    "matched": {
+     "drift": 0.6,
+     "other": 0.6083333333333333,
+     "diff": -0.008333333333333333,
+     "ci": [
+      -0.125,
+      0.1
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 120
+    }
+   },
+   "overconfident (x1.25 logits)|25|one-step|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 0.55,
+     "other": 0.5416666666666666,
+     "diff": 0.008333333333333333,
+     "ci": [
+      0.0,
+      0.025
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.0375,
+     "groups": 120
+    },
+    "matched": {
+     "drift": 0.6,
+     "other": 0.6,
+     "diff": 0.0,
+     "ci": [
+      -0.03333333333333333,
+      0.05
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 120
+    }
+   },
+   "overconfident (x1.25 logits)|25|one-step|equal": {
+    "n_other": 23,
+    "calibrated": {
+     "drift": 0.55,
+     "other": 0.475,
+     "diff": 0.075,
+     "ci": [
+      0.016666666666666666,
+      0.14166666666666666
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.025,
+     "groups": 120
+    },
+    "matched": {
+     "drift": 0.6,
+     "other": 0.6416666666666667,
+     "diff": -0.041666666666666664,
+     "ci": [
+      -0.125,
+      0.05
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 120
+    }
+   },
+   "overconfident (x1.25 logits)|25|Bessel drift, no gradient|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 0.55,
+     "other": 0.5416666666666666,
+     "diff": 0.008333333333333333,
+     "ci": [
+      -0.05,
+      0.06666666666666667
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.03125,
+     "groups": 120
+    },
+    "matched": {
+     "drift": 0.6,
+     "other": 0.5916666666666667,
+     "diff": 0.008333333333333333,
+     "ci": [
+      -0.09166666666666666,
+      0.09166666666666666
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 120
+    }
+   },
+   "overconfident (x1.25 logits)|50|union|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 0.7666666666666667,
+     "other": 0.7333333333333333,
+     "diff": 0.03333333333333333,
+     "ci": [
+      -0.06666666666666667,
+      0.13333333333333333
+     ],
+     "fpr_drift": 0.0375,
+     "fpr_other": 0.1,
+     "groups": 60
+    },
+    "matched": {
+     "drift": 0.7666666666666667,
+     "other": 0.65,
+     "diff": 0.11666666666666667,
+     "ci": [
+      -0.21666666666666667,
+      0.2
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 60
+    }
+   },
+   "overconfident (x1.25 logits)|50|union|equal": {
+    "n_other": 46,
+    "calibrated": {
+     "drift": 0.7666666666666667,
+     "other": 0.6833333333333333,
+     "diff": 0.08333333333333333,
+     "ci": [
+      -0.03333333333333333,
+      0.21666666666666667
+     ],
+     "fpr_drift": 0.0375,
+     "fpr_other": 0.075,
+     "groups": 60
+    },
+    "matched": {
+     "drift": 0.7666666666666667,
+     "other": 0.7333333333333333,
+     "diff": 0.03333333333333333,
+     "ci": [
+      -0.2833333333333333,
+      0.16666666666666666
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 60
+    }
+   },
+   "overconfident (x1.25 logits)|50|one-step|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 0.7666666666666667,
+     "other": 0.7666666666666667,
+     "diff": 0.0,
+     "ci": [
+      -0.05,
+      0.05
+     ],
+     "fpr_drift": 0.0375,
+     "fpr_other": 0.05,
+     "groups": 60
+    },
+    "matched": {
+     "drift": 0.7666666666666667,
+     "other": 0.7666666666666667,
+     "diff": 0.0,
+     "ci": [
+      -0.05,
+      0.06666666666666667
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 60
+    }
+   },
+   "overconfident (x1.25 logits)|50|one-step|equal": {
+    "n_other": 46,
+    "calibrated": {
+     "drift": 0.7666666666666667,
+     "other": 0.6833333333333333,
+     "diff": 0.08333333333333333,
+     "ci": [
+      0.0,
+      0.16666666666666666
+     ],
+     "fpr_drift": 0.0375,
+     "fpr_other": 0.0375,
+     "groups": 60
+    },
+    "matched": {
+     "drift": 0.7666666666666667,
+     "other": 0.7166666666666667,
+     "diff": 0.05,
+     "ci": [
+      -0.21666666666666667,
+      0.16666666666666666
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 60
+    }
+   },
+   "overconfident (x1.25 logits)|50|Bessel drift, no gradient|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 0.7666666666666667,
+     "other": 0.7833333333333333,
+     "diff": -0.016666666666666666,
+     "ci": [
+      -0.11666666666666667,
+      0.08333333333333333
+     ],
+     "fpr_drift": 0.0375,
+     "fpr_other": 0.075,
+     "groups": 60
+    },
+    "matched": {
+     "drift": 0.7666666666666667,
+     "other": 0.7166666666666667,
+     "diff": 0.05,
+     "ci": [
+      -0.11666666666666667,
+      0.23333333333333334
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 60
+    }
+   },
+   "small values, big gradients|25|union|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.04375,
+     "groups": 120
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 120
+    }
+   },
+   "small values, big gradients|25|union|equal": {
+    "n_other": 23,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.025,
+     "groups": 120
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 120
+    }
+   },
+   "small values, big gradients|25|one-step|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.06666666666666667,
+     "diff": 0.9333333333333333,
+     "ci": [
+      0.8833333333333333,
+      0.975
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.0375,
+     "groups": 120
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.075,
+     "diff": 0.925,
+     "ci": [
+      0.8166666666666667,
+      0.975
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 120
+    }
+   },
+   "small values, big gradients|25|one-step|equal": {
+    "n_other": 23,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.08333333333333333,
+     "diff": 0.9166666666666666,
+     "ci": [
+      0.8666666666666667,
+      0.9666666666666667
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.025,
+     "groups": 120
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.125,
+     "diff": 0.875,
+     "ci": [
+      0.8083333333333333,
+      0.9333333333333333
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 120
+    }
+   },
+   "small values, big gradients|25|Bessel drift, no gradient|same": {
+    "n_other": 25,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.575,
+     "diff": 0.425,
+     "ci": [
+      0.3333333333333333,
+      0.5166666666666667
+     ],
+     "fpr_drift": 0.03125,
+     "fpr_other": 0.03125,
+     "groups": 120
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.6416666666666667,
+     "diff": 0.35833333333333334,
+     "ci": [
+      0.23333333333333334,
+      0.475
+     ],
+     "honest_groups": 160,
+     "spoiled_groups": 120
+    }
+   },
+   "small values, big gradients|50|union|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "fpr_drift": 0.0375,
+     "fpr_other": 0.1,
+     "groups": 60
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 60
+    }
+   },
+   "small values, big gradients|50|union|equal": {
+    "n_other": 46,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "fpr_drift": 0.0375,
+     "fpr_other": 0.075,
+     "groups": 60
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 1.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 60
+    }
+   },
+   "small values, big gradients|50|one-step|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.03333333333333333,
+     "diff": 0.9666666666666667,
+     "ci": [
+      0.9166666666666666,
+      1.0
+     ],
+     "fpr_drift": 0.0375,
+     "fpr_other": 0.05,
+     "groups": 60
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.03333333333333333,
+     "diff": 0.9666666666666667,
+     "ci": [
+      0.9,
+      1.0
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 60
+    }
+   },
+   "small values, big gradients|50|one-step|equal": {
+    "n_other": 46,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.016666666666666666,
+     "diff": 0.9833333333333333,
+     "ci": [
+      0.95,
+      1.0
+     ],
+     "fpr_drift": 0.0375,
+     "fpr_other": 0.0375,
+     "groups": 60
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.016666666666666666,
+     "diff": 0.9833333333333333,
+     "ci": [
+      0.9,
+      1.0
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 60
+    }
+   },
+   "small values, big gradients|50|Bessel drift, no gradient|same": {
+    "n_other": 50,
+    "calibrated": {
+     "drift": 1.0,
+     "other": 0.8833333333333333,
+     "diff": 0.11666666666666667,
+     "ci": [
+      0.03333333333333333,
+      0.2
+     ],
+     "fpr_drift": 0.0375,
+     "fpr_other": 0.075,
+     "groups": 60
+    },
+    "matched": {
+     "drift": 1.0,
+     "other": 0.8166666666666667,
+     "diff": 0.18333333333333332,
+     "ci": [
+      0.03333333333333333,
+      0.4166666666666667
+     ],
+     "honest_groups": 80,
+     "spoiled_groups": 60
+    }
+   }
+  }
+ }
+}

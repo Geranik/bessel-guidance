@@ -19,3 +19,41 @@ Both local executions used the MNIST training split, Python 3.9.6, SciPy 1.13.1 
 The sign of each principal axis is arbitrary. The two local fits gave opposite signs on 33 of 40 axes. After sign alignment, the maximum absolute difference between the two bases was below 2 × 10⁻¹³ and all component weights matched. Drawing the same noise coordinates in two different bases can give different simulated images. The original basis was not archived, so we cannot attribute every difference from the original run to the sign choices.
 
 Each `pca_fit.npz` records the first 40 rows of `Vt`, the component log weights, means and covariance eigenvalues from a separate check of the same fit. The [MNIST notebook](../../notebooks/MNIST.ipynb) verifies the sign comparison and the bootstrap counts. The `results_minlaw_stopped` files use first crossings. `results_finer.json` uses a final-confidence filter.
+
+## Grid and detector checks
+
+Two additional runs used the OpenBLAS environment above and the local MNIST training split. Each script ran in a separate process and fitted its own mixture. Section 20 of the [MNIST notebook](../../notebooks/MNIST.ipynb) reads the saved JSON files. All original Colab measurements remain in their own folders.
+
+| Script | Measurements | Plots |
+| --- | --- | --- |
+| [Grid refinement v2](../../src/cell_exp1b_steps_v2.py) | [Forecasts, observed exits and final step](openblas/results_exp1b_steps.json) | [Forecast errors](openblas/exp1b_error_vs_step.png), [local drift](openblas/exp1b_local_kappa.png) |
+| [Combined tests v2](../../src/cell_exp2c_union_v2.py) | [Group results and paired intervals](openblas/results_exp2c_union.json) | [Differences in detection rates](openblas/exp2c_union.png) |
+
+For 4,000 steps, w = 2 and m = 0.2, the original raw forecast error is +0.045. The repeat gives +0.011 with a 95% interval from −0.016 to +0.038. The exit-level calculation uses observed outcomes. In this calculation we apply the scale function before averaging. The local drift plot uses squared probability changes as a proxy for the clock.
+
+For logits multiplied by 1.25 at w = 2, the drift and combined checks flag 60.0% and 55.8% of 120 groups of 25 paths. The 95% paired interval for the difference includes zero. These rates use the second set of thresholds, chosen to target 5% false alarms. The cost estimates use assumptions about the cost of evaluating the classifier and its gradient.
+
+To run these checks from the repository root with an existing MNIST training set in `data/MNIST/raw`, use the command below. Change `MNIST_DIR` to the parent of the MNIST folder if needed. Each invocation writes to a new directory under `runs/`.
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MPLBACKEND=Agg
+for script in cell_exp1b_steps_v2 cell_exp2c_union_v2
+do
+  python - "$script" <<'PY'
+import os
+import runpy
+import sys
+from pathlib import Path
+from tempfile import mkdtemp
+from torchvision.datasets import MNIST
+
+src = Path("src").resolve()
+data = MNIST(os.environ.get("MNIST_DIR", "data"), train=True, download=False)
+Path("runs").mkdir(exist_ok=True)
+out = Path(mkdtemp(prefix=sys.argv[1] + "-", dir="runs")).resolve()
+print(out)
+runpy.run_path(str(src / (sys.argv[1] + ".py")),
+               init_globals={"SRC": src, "OUT": out, "train_ds": data})
+PY
+done
+```

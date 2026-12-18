@@ -16,6 +16,7 @@ Start with [MNIST run 2](mnist_run2/results_trained.json) or [Fashion-MNIST](fas
 | [Dip forecasts](mnist_run2/results_exp1_transfer.json) | Eight Gaussian mixture samplers, three sampling conditions and two lower thresholds | MNIST 17 |
 | [Perturbation tests](mnist_run2/results_exp2_detect.json) | Sensitivity to changes in probabilities or gradients | MNIST 18 |
 | [Grid refinement](mnist_run2/results_exp1b_steps.json) | Forecasts on grids of 250 to 4,000 steps and independent continuations | MNIST 19 |
+| [New grid and detector checks](replications/README.md#grid-and-detector-checks) | Separate runs with exit levels, last-step checks and matched false alarm rates | MNIST 20 |
 
 ## Interpreting the numbers
 

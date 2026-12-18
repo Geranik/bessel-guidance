@@ -23,10 +23,13 @@ The transfer, detection and grid refinement scripts share [ideal_lab.py](ideal_l
 
 [Gaussian_mixture.ipynb](../notebooks/Gaussian_mixture.ipynb) runs the [Gaussian scripts](gaussian/) as separate Python processes. They use the current run folder for output. The [plotting notebook](../notebooks/paper_figures.ipynb) contains the figure code directly and uses the archived numerical inputs.
 
+## Independent runs
+
+The [revised grid refinement](cell_exp1b_steps_v2.py) and [combined tests with matched false alarm rates](cell_exp2c_union_v2.py) ran in separate Python processes. [Instructions and results](../results/replications/README.md#grid-and-detector-checks) document the inputs and output files. MNIST section 20 checks both sets of results.
+
 ## Additional scripts
 
 The original folders also contain the following variants. They have no separate archived outputs here. Some write to the same filenames as the versions above, so use a fresh run directory when comparing versions.
 
 - [Revised evaluation](cell_honest_E.py), [timing](cell_cost_timing.py) and [confidence along unguided paths](cell_loop_H.py). The last script expects `tau_calibration.pt` in `OUT` after the calibration cell.
-- [Revised grid refinement](cell_exp1b_steps_v2.py).
-- [Extended detection](cell_exp2b_detect.py), [combined tests](cell_exp2c_union.py) and [combined tests with matched false alarm rates](cell_exp2c_union_v2.py).
+- [Extended detection](cell_exp2b_detect.py) and [original combined tests](cell_exp2c_union.py).
