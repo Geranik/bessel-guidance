@@ -1,5 +1,7 @@
 # Reading the results
 
+The [Gaussian archive](gaussian/) contains the original paths used for plotting, the minimum statistics and their summaries. The [replications](replications/) keep fresh runs separate from the original files.
+
 Start with [MNIST run 2](mnist_run2/results_trained.json) or [Fashion-MNIST](fashion_mnist/results_trained.json). These files match the printed measurements in section 7 of the two notebooks. [MNIST run 1](mnist_run1/results_trained.json) uses a smaller network and clipping.
 
 | Result | What was measured | Notebook section |
@@ -20,4 +22,4 @@ Start with [MNIST run 2](mnist_run2/results_trained.json) or [Fashion-MNIST](fas
 - In section 7, the guiding classifier labels the 800 images at each weight. Section 14 uses a separate sample of 500 digits per weight to compare evaluators. The matrix warning in that cell concerns the feature distance.
 - The P4 minimum uses the full path, conditional on final confidence above 0.99. It answers a different question from stopping at the first crossing of an upper level. Only six Fashion-MNIST paths qualify at weight 1. The later comparison requires more than ten.
 - For MNIST run 2 at weight 4, the first bin has too few observations for the two update estimates. In `results_push_split.json` both missing values are stored as JSON `null` in place of the original `NaN`.
-- The dip forecasts use standard errors. The [bootstrap revision](../src/cell_exp1_transfer_v2.py) has no saved result in this collection. The grid refinement experiment has its own bootstrap intervals.
+- The archived transfer forecasts use standard errors. The [bootstrap revision](../src/cell_exp1_transfer_v2.py) was run separately in MNIST section 17.1. [Local reruns](replications/) include its whole-path intervals. The grid refinement experiment has its own bootstrap intervals.

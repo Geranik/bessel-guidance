@@ -263,5 +263,7 @@ for d, mk in zip(direct, ["o", "s", "^", "D"]):
 ax[1].plot([0, 1], [0, 1], "k--", lw=1)
 ax[1].set_xlabel("Bessel prediction for this start state"); ax[1].set_ylabel(f"re-runs ({R_RE} per state)")
 ax[1].set_title(f"direct check, m = {M_DIRECT}"); ax[1].legend(fontsize=7)
-fig.tight_layout(); fig.savefig(OUT / "exp1_transfer.png", dpi=150); plt.show()
+fig.tight_layout(); fig.savefig(OUT / "exp1_transfer.png", dpi=150)
+if plt.get_backend().lower() != "agg":
+    plt.show()
 print(f"total {time.time() - t0:.0f} s; saved results_exp1_transfer.json and exp1_transfer.png")

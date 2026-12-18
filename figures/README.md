@@ -1,5 +1,7 @@
 # Figures
 
+The [paper figures](paper/) combine the two training runs with results from a Gaussian mixture fitted to MNIST. All five plots can be generated in [paper_figures.ipynb](../notebooks/paper_figures.ipynb).
+
 Browse [MNIST run 1](mnist_run1/), [MNIST run 2](mnist_run2/) or [Fashion-MNIST](fashion_mnist/). These PNG files come from the original experiment folders. The inline Colab renderings can differ in resolution.
 
 | PNG files | Source |
