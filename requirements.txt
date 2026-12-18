@@ -1,8 +1,8 @@
-# Core libraries imported by the MNIST and Gaussian mixture experiments.
-# Package versions will be recorded with the original training environment.
+# Core dependencies for the notebooks. Use a matching torch/torchvision pair.
+torch>=2.6
+torchvision>=0.21
 numpy
 scipy
 scikit-learn
 matplotlib
-torch
-torchvision
+jupyterlab

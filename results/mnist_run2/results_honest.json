@@ -1,0 +1,50 @@
+{
+ "floor_own_vs_own": 8.37310143428114,
+ "floor_real_vs_real": 8.270688674865768,
+ "own_vs_real": 260.866859703639,
+ "real_diversity_vs_own": 0.8181091999626936,
+ "runs": {
+  "old_w1": {
+   "acc_judge": 0.55,
+   "acc_self": 0.658,
+   "fd_own": 12.024103457912394,
+   "fd_real": 276.08274807217884,
+   "diversity": 0.9834196362734792
+  },
+  "old_w2": {
+   "acc_judge": 0.678,
+   "acc_self": 0.864,
+   "fd_own": 14.195093931347927,
+   "fd_real": 224.9975135740498,
+   "diversity": 0.9560940530164712
+  },
+  "old_w4": {
+   "acc_judge": 0.786,
+   "acc_self": 0.946,
+   "fd_own": 26.110411034423343,
+   "fd_real": 173.6685029535736,
+   "diversity": 0.9542656047041158
+  },
+  "calibrated_w1": {
+   "acc_judge": 0.402,
+   "acc_self": 0.536,
+   "fd_own": 16.30907737358891,
+   "fd_real": 313.83569963931427,
+   "diversity": 0.9860891828024861
+  },
+  "calibrated_w2": {
+   "acc_judge": 0.632,
+   "acc_self": 0.848,
+   "fd_own": 11.87840103892794,
+   "fd_real": 247.32174986718724,
+   "diversity": 0.9676605595895612
+  },
+  "calibrated_w4": {
+   "acc_judge": 0.804,
+   "acc_self": 0.978,
+   "fd_own": 27.545015336124692,
+   "fd_real": 172.36827061528504,
+   "diversity": 0.9371521964153858
+  }
+ }
+}
