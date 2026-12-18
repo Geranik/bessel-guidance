@@ -25,11 +25,11 @@ The transfer, detection and grid refinement scripts share [ideal_lab.py](ideal_l
 
 ## Independent runs
 
-The [revised grid refinement](cell_exp1b_steps_v2.py) and [combined tests with matched false alarm rates](cell_exp2c_union_v2.py) ran in separate Python processes. [Instructions and results](../results/replications/README.md#grid-and-detector-checks) document the inputs and output files. MNIST section 20 checks both sets of results.
+The [revised grid refinement](cell_exp1b_steps_v2.py), [extended detection](cell_exp2b_detect.py) and [combined tests with matched false alarm rates](cell_exp2c_union_v2.py) ran in separate Python processes. [Instructions and results](../results/replications/README.md#grid-and-detector-checks) document the inputs and output files. MNIST section 20 checks the grid and combined-test results.
 
 ## Additional scripts
 
 The original folders also contain the following variants. They have no separate archived outputs here. Some write to the same filenames as the versions above, so use a fresh run directory when comparing versions.
 
 - [Revised evaluation](cell_honest_E.py), [timing](cell_cost_timing.py) and [confidence along unguided paths](cell_loop_H.py). The last script expects `tau_calibration.pt` in `OUT` after the calibration cell.
-- [Extended detection](cell_exp2b_detect.py) and [original combined tests](cell_exp2c_union.py).
+- [Original combined tests](cell_exp2c_union.py).

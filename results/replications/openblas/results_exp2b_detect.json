@@ -1,0 +1,3107 @@
+{
+ "A": {
+  "cost": {
+   "one-step": 1140.0,
+   "fluctuation": 1420.0,
+   "calibration": 1000.84,
+   "Bessel drift, no gradient": 1140.14,
+   "Bessel drift": 1420.14,
+   "Bessel minimum": 1140.14
+  },
+  "sizes": {
+   "one-step": [
+    25,
+    31,
+    50,
+    62
+   ],
+   "fluctuation": [
+    25,
+    50
+   ],
+   "Bessel drift, no gradient": [
+    25,
+    31,
+    50,
+    62
+   ],
+   "Bessel drift": [
+    25,
+    50
+   ],
+   "calibration": [
+    25,
+    35,
+    50,
+    71
+   ],
+   "Bessel minimum": [
+    25,
+    31,
+    50,
+    62
+   ]
+  },
+  "thr": {
+   "one-step|25": 2.1549134085879773,
+   "one-step|31": 2.1446370359274405,
+   "one-step|50": 2.1234661503096977,
+   "one-step|62": 2.131172238576688,
+   "fluctuation|25": 4.177444814441976,
+   "fluctuation|50": 5.727563091244252,
+   "Bessel drift, no gradient|25": 2.324500847962737,
+   "Bessel drift, no gradient|31": 2.6547392192458776,
+   "Bessel drift, no gradient|50": 2.492205262252182,
+   "Bessel drift, no gradient|62": 2.569845048970053,
+   "Bessel drift|25": 2.048257067891878,
+   "Bessel drift|50": 2.3359743740166654,
+   "calibration|25": 1.9166661164497127,
+   "calibration|35": 2.574801630265348,
+   "calibration|50": 2.2012955298355394,
+   "calibration|71": 2.004201668379048,
+   "Bessel minimum|25": 0.2887020532379295,
+   "Bessel minimum|31": 0.24833899974421367,
+   "Bessel minimum|50": 0.2110394904865372,
+   "Bessel minimum|62": 0.19110630439534534
+  },
+  "fpr": {
+   "honest|one-step|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.058333333333333334,
+    "ci": [
+     0.02854064663137293,
+     0.1155272594680315
+    ]
+   },
+   "honest|one-step|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.041666666666666664,
+    "ci": [
+     0.0163204434524125,
+     0.10228342507533544
+    ]
+   },
+   "honest|one-step|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.05,
+    "ci": [
+     0.01714919117914121,
+     0.13700734625099836
+    ]
+   },
+   "honest|one-step|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 0.020833333333333332,
+    "ci": [
+     0.003687015979399688,
+     0.10899469137531158
+    ]
+   },
+   "honest|fluctuation|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.06666666666666667,
+    "ci": [
+     0.03416489747129058,
+     0.12605267077718166
+    ]
+   },
+   "honest|fluctuation|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.06666666666666667,
+    "ci": [
+     0.02622827414319792,
+     0.15925579893767722
+    ]
+   },
+   "honest|Bessel drift, no gradient|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.08333333333333333,
+    "ci": [
+     0.045893154816730314,
+     0.14662373772987763
+    ]
+   },
+   "honest|Bessel drift, no gradient|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.010416666666666666,
+    "ci": [
+     0.001841122818436635,
+     0.056667554927112326
+    ]
+   },
+   "honest|Bessel drift, no gradient|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.06666666666666667,
+    "ci": [
+     0.02622827414319792,
+     0.15925579893767722
+    ]
+   },
+   "honest|Bessel drift, no gradient|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 0.020833333333333332,
+    "ci": [
+     0.003687015979399688,
+     0.10899469137531158
+    ]
+   },
+   "honest|Bessel drift|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.06666666666666667,
+    "ci": [
+     0.03416489747129058,
+     0.12605267077718166
+    ]
+   },
+   "honest|Bessel drift|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.016666666666666666,
+    "ci": [
+     0.002948083860873682,
+     0.08855338226779477
+    ]
+   },
+   "honest|calibration|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.058333333333333334,
+    "ci": [
+     0.02854064663137293,
+     0.1155272594680315
+    ]
+   },
+   "honest|calibration|35": {
+    "took_place": 1.0,
+    "n_groups": 85,
+    "rate": 0.011764705882352941,
+    "ci": [
+     0.0020797335877093294,
+     0.06367324699796226
+    ]
+   },
+   "honest|calibration|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.016666666666666666,
+    "ci": [
+     0.002948083860873682,
+     0.08855338226779477
+    ]
+   },
+   "honest|calibration|71": {
+    "took_place": 1.0,
+    "n_groups": 42,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.08380161250916197
+    ]
+   },
+   "honest|Bessel minimum|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.013037340166920576,
+     0.0825815794852803
+    ]
+   },
+   "honest|Bessel minimum|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.041666666666666664,
+    "ci": [
+     0.0163204434524125,
+     0.10228342507533544
+    ]
+   },
+   "honest|Bessel minimum|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.009189126490150246,
+     0.11363987528925378
+    ]
+   },
+   "honest|Bessel minimum|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 0.0625,
+    "ci": [
+     0.021482843131227225,
+     0.1683569766274222
+    ]
+   }
+  },
+  "power": {
+   "overconfident (x1.25 logits)|one-step|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.8416666666666667,
+    "ci": [
+     0.7659051081885379,
+     0.8962310399232437
+    ]
+   },
+   "error only mid-generation|one-step|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "sign flips (over early, under late)|one-step|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.975,
+    "ci": [
+     0.9290687625956524,
+     0.9914619799012145
+    ]
+   },
+   "small values, big gradients|one-step|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.05,
+    "ci": [
+     0.023114049304474235,
+     0.10480419464586234
+    ]
+   },
+   "overconfident (x1.25 logits)|one-step|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.8854166666666666,
+    "ci": [
+     0.8063720685325512,
+     0.9348019511145699
+    ]
+   },
+   "error only mid-generation|one-step|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 1.0,
+    "ci": [
+     0.9615230525151842,
+     1.0000000000000002
+    ]
+   },
+   "sign flips (over early, under late)|one-step|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 1.0,
+    "ci": [
+     0.9615230525151842,
+     1.0000000000000002
+    ]
+   },
+   "small values, big gradients|one-step|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.041666666666666664,
+    "ci": [
+     0.0163204434524125,
+     0.10228342507533544
+    ]
+   },
+   "overconfident (x1.25 logits)|one-step|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.95,
+    "ci": [
+     0.8629926537490016,
+     0.9828508088208587
+    ]
+   },
+   "error only mid-generation|one-step|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|one-step|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|one-step|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.05,
+    "ci": [
+     0.01714919117914121,
+     0.13700734625099836
+    ]
+   },
+   "overconfident (x1.25 logits)|one-step|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 0.9791666666666666,
+    "ci": [
+     0.8910053086246883,
+     0.9963129840206002
+    ]
+   },
+   "error only mid-generation|one-step|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 1.0,
+    "ci": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|one-step|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 1.0,
+    "ci": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|one-step|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 0.020833333333333332,
+    "ci": [
+     0.003687015979399688,
+     0.10899469137531158
+    ]
+   },
+   "overconfident (x1.25 logits)|fluctuation|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.5916666666666667,
+    "ci": [
+     0.5022061864748179,
+     0.6754400971649285
+    ]
+   },
+   "error only mid-generation|fluctuation|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "sign flips (over early, under late)|fluctuation|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "small values, big gradients|fluctuation|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "overconfident (x1.25 logits)|fluctuation|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.8,
+    "ci": [
+     0.6821795390818299,
+     0.8817161026314104
+    ]
+   },
+   "error only mid-generation|fluctuation|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|fluctuation|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|fluctuation|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.8916666666666667,
+    "ci": [
+     0.8234449199472613,
+     0.9355892010589275
+    ]
+   },
+   "error only mid-generation|Bessel drift, no gradient|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "small values, big gradients|Bessel drift, no gradient|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.21666666666666667,
+    "ci": [
+     0.15236622842757383,
+     0.2985452585041196
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.96875,
+    "ci": [
+     0.9121117385108631,
+     0.989316123222122
+    ]
+   },
+   "error only mid-generation|Bessel drift, no gradient|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 1.0,
+    "ci": [
+     0.9615230525151842,
+     1.0000000000000002
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 1.0,
+    "ci": [
+     0.9615230525151842,
+     1.0000000000000002
+    ]
+   },
+   "small values, big gradients|Bessel drift, no gradient|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.13541666666666666,
+    "ci": [
+     0.08087629796762788,
+     0.21801314290671706
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.9666666666666667,
+    "ci": [
+     0.8863601247107462,
+     0.9908108735098498
+    ]
+   },
+   "error only mid-generation|Bessel drift, no gradient|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|Bessel drift, no gradient|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.23333333333333334,
+    "ci": [
+     0.1443943161843107,
+     0.3543651134039202
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 1.0,
+    "ci": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   },
+   "error only mid-generation|Bessel drift, no gradient|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 1.0,
+    "ci": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 1.0,
+    "ci": [
+     0.9258973488472576,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|Bessel drift, no gradient|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 0.375,
+    "ci": [
+     0.2521507240406812,
+     0.5163749387475043
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.8833333333333333,
+    "ci": [
+     0.8136649880680831,
+     0.9292194707890375
+    ]
+   },
+   "error only mid-generation|Bessel drift|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.9833333333333333,
+    "ci": [
+     0.9412628731870861,
+     0.9954175314588486
+    ]
+   },
+   "small values, big gradients|Bessel drift|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.9833333333333333,
+    "ci": [
+     0.9114466177322051,
+     0.9970519161391262
+    ]
+   },
+   "error only mid-generation|Bessel drift|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|Bessel drift|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "overconfident (x1.25 logits)|calibration|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.225,
+    "ci": [
+     0.1594905146581338,
+     0.3075706344226275
+    ]
+   },
+   "error only mid-generation|calibration|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.4083333333333333,
+    "ci": [
+     0.3245599028350716,
+     0.4977938135251822
+    ]
+   },
+   "sign flips (over early, under late)|calibration|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.041666666666666664,
+    "ci": [
+     0.017926452505837805,
+     0.0938421292954309
+    ]
+   },
+   "small values, big gradients|calibration|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.058333333333333334,
+    "ci": [
+     0.02854064663137293,
+     0.1155272594680315
+    ]
+   },
+   "overconfident (x1.25 logits)|calibration|35": {
+    "took_place": 1.0,
+    "n_groups": 85,
+    "rate": 0.21176470588235294,
+    "ci": [
+     0.13836125681504122,
+     0.3100953220849336
+    ]
+   },
+   "error only mid-generation|calibration|35": {
+    "took_place": 1.0,
+    "n_groups": 85,
+    "rate": 0.4117647058823529,
+    "ci": [
+     0.3131683862386879,
+     0.51799179097559
+    ]
+   },
+   "sign flips (over early, under late)|calibration|35": {
+    "took_place": 1.0,
+    "n_groups": 85,
+    "rate": 0.023529411764705882,
+    "ci": [
+     0.0064763754542195365,
+     0.08178858150288165
+    ]
+   },
+   "small values, big gradients|calibration|35": {
+    "took_place": 1.0,
+    "n_groups": 85,
+    "rate": 0.011764705882352941,
+    "ci": [
+     0.0020797335877093294,
+     0.06367324699796226
+    ]
+   },
+   "overconfident (x1.25 logits)|calibration|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.2833333333333333,
+    "ci": [
+     0.1850667860430859,
+     0.40767525049735165
+    ]
+   },
+   "error only mid-generation|calibration|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.5666666666666667,
+    "ci": [
+     0.44103214654694856,
+     0.6842779960559936
+    ]
+   },
+   "sign flips (over early, under late)|calibration|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.009189126490150246,
+     0.11363987528925378
+    ]
+   },
+   "small values, big gradients|calibration|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.016666666666666666,
+    "ci": [
+     0.002948083860873682,
+     0.08855338226779477
+    ]
+   },
+   "overconfident (x1.25 logits)|calibration|71": {
+    "took_place": 1.0,
+    "n_groups": 42,
+    "rate": 0.40476190476190477,
+    "ci": [
+     0.27042647671209086,
+     0.5550595447182258
+    ]
+   },
+   "error only mid-generation|calibration|71": {
+    "took_place": 1.0,
+    "n_groups": 42,
+    "rate": 0.9047619047619048,
+    "ci": [
+     0.7793460477494668,
+     0.9623383611716879
+    ]
+   },
+   "sign flips (over early, under late)|calibration|71": {
+    "took_place": 1.0,
+    "n_groups": 42,
+    "rate": 0.09523809523809523,
+    "ci": [
+     0.0376616388283121,
+     0.2206539522505333
+    ]
+   },
+   "small values, big gradients|calibration|71": {
+    "took_place": 1.0,
+    "n_groups": 42,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.08380161250916197
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.125,
+    "ci": [
+     0.07723428880969682,
+     0.19603091448225032
+    ]
+   },
+   "error only mid-generation|Bessel minimum|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.15833333333333333,
+    "ci": [
+     0.10376896007675636,
+     0.2340948918114622
+    ]
+   },
+   "sign flips (over early, under late)|Bessel minimum|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.10833333333333334,
+    "ci": [
+     0.0644107989410726,
+     0.1765550800527389
+    ]
+   },
+   "small values, big gradients|Bessel minimum|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.016666666666666666,
+    "ci": [
+     0.004582468541151394,
+     0.058737126812913806
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.23958333333333334,
+    "ci": [
+     0.1652810553652917,
+     0.3339256881163833
+    ]
+   },
+   "error only mid-generation|Bessel minimum|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.2916666666666667,
+    "ci": [
+     0.21016461419964405,
+     0.38920078058569607
+    ]
+   },
+   "sign flips (over early, under late)|Bessel minimum|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.20833333333333334,
+    "ci": [
+     0.13910723657424498,
+     0.30000431612523104
+    ]
+   },
+   "small values, big gradients|Bessel minimum|31": {
+    "took_place": 1.0,
+    "n_groups": 96,
+    "rate": 0.052083333333333336,
+    "ci": [
+     0.022449269421270103,
+     0.11618632936721088
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.16666666666666666,
+    "ci": [
+     0.09313077201321032,
+     0.28031851497207827
+    ]
+   },
+   "error only mid-generation|Bessel minimum|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.2833333333333333,
+    "ci": [
+     0.1850667860430859,
+     0.40767525049735165
+    ]
+   },
+   "sign flips (over early, under late)|Bessel minimum|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.13333333333333333,
+    "ci": [
+     0.06914026978309641,
+     0.24165394590072103
+    ]
+   },
+   "small values, big gradients|Bessel minimum|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.009189126490150246,
+     0.11363987528925378
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 0.20833333333333334,
+    "ci": [
+     0.11730147795889813,
+     0.3425917352135348
+    ]
+   },
+   "error only mid-generation|Bessel minimum|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 0.3333333333333333,
+    "ci": [
+     0.2167660137089678,
+     0.47460153667527943
+    ]
+   },
+   "sign flips (over early, under late)|Bessel minimum|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 0.1875,
+    "ci": [
+     0.10191276348200173,
+     0.31940139348846214
+    ]
+   },
+   "small values, big gradients|Bessel minimum|62": {
+    "took_place": 1.0,
+    "n_groups": 48,
+    "rate": 0.041666666666666664,
+    "ci": [
+     0.011501652078965613,
+     0.13975911147771472
+    ]
+   }
+  },
+  "diff": {
+   "overconfident (x1.25 logits)|one-step|25": {
+    "diff": 0.041666666666666664,
+    "ci": [
+     -0.016666666666666666,
+     0.09166666666666666
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|fluctuation|25": {
+    "diff": 0.2916666666666667,
+    "ci": [
+     0.19166666666666668,
+     0.39166666666666666
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|25": {
+    "diff": -0.008333333333333333,
+    "ci": [
+     -0.05,
+     0.025
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|calibration|25": {
+    "diff": 0.6583333333333333,
+    "ci": [
+     0.5666666666666667,
+     0.75
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|25": {
+    "diff": 0.7583333333333333,
+    "ci": [
+     0.675,
+     0.8333333333333334
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|one-step|50": {
+    "diff": 0.03333333333333333,
+    "ci": [
+     0.0,
+     0.08333333333333333
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|fluctuation|50": {
+    "diff": 0.18333333333333332,
+    "ci": [
+     0.08333333333333333,
+     0.2833333333333333
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|50": {
+    "diff": 0.016666666666666666,
+    "ci": [
+     0.0,
+     0.05
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|calibration|50": {
+    "diff": 0.7,
+    "ci": [
+     0.5833333333333334,
+     0.8166666666666667
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|50": {
+    "diff": 0.8166666666666667,
+    "ci": [
+     0.7166666666666667,
+     0.9
+    ],
+    "groups": 60
+   },
+   "error only mid-generation|one-step|25": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 120
+   },
+   "error only mid-generation|fluctuation|25": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 120
+   },
+   "error only mid-generation|Bessel drift, no gradient|25": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 120
+   },
+   "error only mid-generation|calibration|25": {
+    "diff": 0.5916666666666667,
+    "ci": [
+     0.5,
+     0.6833333333333333
+    ],
+    "groups": 120
+   },
+   "error only mid-generation|Bessel minimum|25": {
+    "diff": 0.8416666666666667,
+    "ci": [
+     0.7747916666666667,
+     0.9002083333333322
+    ],
+    "groups": 120
+   },
+   "error only mid-generation|one-step|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "error only mid-generation|fluctuation|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "error only mid-generation|Bessel drift, no gradient|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "error only mid-generation|calibration|50": {
+    "diff": 0.43333333333333335,
+    "ci": [
+     0.3,
+     0.5666666666666667
+    ],
+    "groups": 60
+   },
+   "error only mid-generation|Bessel minimum|50": {
+    "diff": 0.7166666666666667,
+    "ci": [
+     0.6,
+     0.8333333333333334
+    ],
+    "groups": 60
+   },
+   "sign flips (over early, under late)|one-step|25": {
+    "diff": 0.008333333333333333,
+    "ci": [
+     -0.016666666666666666,
+     0.041666666666666664
+    ],
+    "groups": 120
+   },
+   "sign flips (over early, under late)|fluctuation|25": {
+    "diff": -0.016666666666666666,
+    "ci": [
+     -0.041666666666666664,
+     0.0
+    ],
+    "groups": 120
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|25": {
+    "diff": -0.016666666666666666,
+    "ci": [
+     -0.041666666666666664,
+     0.0
+    ],
+    "groups": 120
+   },
+   "sign flips (over early, under late)|calibration|25": {
+    "diff": 0.9416666666666667,
+    "ci": [
+     0.8916666666666667,
+     0.9833333333333333
+    ],
+    "groups": 120
+   },
+   "sign flips (over early, under late)|Bessel minimum|25": {
+    "diff": 0.875,
+    "ci": [
+     0.8166666666666667,
+     0.9333333333333333
+    ],
+    "groups": 120
+   },
+   "sign flips (over early, under late)|one-step|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "sign flips (over early, under late)|fluctuation|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "sign flips (over early, under late)|calibration|50": {
+    "diff": 0.9666666666666667,
+    "ci": [
+     0.9166666666666666,
+     1.0
+    ],
+    "groups": 60
+   },
+   "sign flips (over early, under late)|Bessel minimum|50": {
+    "diff": 0.8666666666666667,
+    "ci": [
+     0.7833333333333333,
+     0.95
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|one-step|25": {
+    "diff": 0.95,
+    "ci": [
+     0.9083333333333333,
+     0.9833333333333333
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|fluctuation|25": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|Bessel drift, no gradient|25": {
+    "diff": 0.7833333333333333,
+    "ci": [
+     0.7083333333333334,
+     0.85
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|calibration|25": {
+    "diff": 0.9416666666666667,
+    "ci": [
+     0.9,
+     0.975
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|Bessel minimum|25": {
+    "diff": 0.9833333333333333,
+    "ci": [
+     0.9583333333333334,
+     1.0
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|one-step|50": {
+    "diff": 0.95,
+    "ci": [
+     0.8833333333333333,
+     1.0
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|fluctuation|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|Bessel drift, no gradient|50": {
+    "diff": 0.7666666666666667,
+    "ci": [
+     0.66625,
+     0.8666666666666667
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|calibration|50": {
+    "diff": 0.9833333333333333,
+    "ci": [
+     0.95,
+     1.0
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|Bessel minimum|50": {
+    "diff": 0.9666666666666667,
+    "ci": [
+     0.9166666666666666,
+     1.0
+    ],
+    "groups": 60
+   }
+  },
+  "equal": {
+   "overconfident (x1.25 logits)|one-step|25": {
+    "n_paths": 31,
+    "rate": 0.8854166666666666,
+    "diff": -0.002083333333333326,
+    "ci": [
+     -0.0878679617580012,
+     0.08370129509133455
+    ]
+   },
+   "overconfident (x1.25 logits)|fluctuation|25": {
+    "n_paths": 25,
+    "rate": 0.5916666666666667,
+    "diff": 0.29166666666666663,
+    "ci": [
+     0.18662627320177494,
+     0.3967070601315583
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|25": {
+    "n_paths": 31,
+    "rate": 0.96875,
+    "diff": -0.0854166666666667,
+    "ci": [
+     -0.1525776219096017,
+     -0.018255711423731696
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift|25": {
+    "n_paths": 25,
+    "rate": 0.8833333333333333,
+    "diff": 0.0,
+    "ci": [
+     -0.08122994339345378,
+     0.08122994339345378
+    ]
+   },
+   "overconfident (x1.25 logits)|calibration|25": {
+    "n_paths": 35,
+    "rate": 0.21176470588235294,
+    "diff": 0.6715686274509803,
+    "ci": [
+     0.5674380886442423,
+     0.7756991662577184
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|25": {
+    "n_paths": 31,
+    "rate": 0.23958333333333334,
+    "diff": 0.6437499999999999,
+    "ci": [
+     0.5408446326631301,
+     0.7466553673368698
+    ]
+   },
+   "overconfident (x1.25 logits)|one-step|50": {
+    "n_paths": 62,
+    "rate": 0.9791666666666666,
+    "diff": 0.004166666666666652,
+    "ci": [
+     -0.04762088345131275,
+     0.05595421678464605
+    ]
+   },
+   "overconfident (x1.25 logits)|fluctuation|50": {
+    "n_paths": 50,
+    "rate": 0.8,
+    "diff": 0.18333333333333324,
+    "ci": [
+     0.07706201738875394,
+     0.2896046492779125
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|50": {
+    "n_paths": 62,
+    "rate": 1.0,
+    "diff": -0.01666666666666672,
+    "ci": [
+     -0.0490599673000682,
+     0.015726633966734765
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift|50": {
+    "n_paths": 50,
+    "rate": 0.9833333333333333,
+    "diff": 0.0,
+    "ci": [
+     -0.04581104508578535,
+     0.04581104508578535
+    ]
+   },
+   "overconfident (x1.25 logits)|calibration|50": {
+    "n_paths": 71,
+    "rate": 0.40476190476190477,
+    "diff": 0.5785714285714285,
+    "ci": [
+     0.42662945621697024,
+     0.7305134009258868
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|50": {
+    "n_paths": 62,
+    "rate": 0.20833333333333334,
+    "diff": 0.7749999999999999,
+    "ci": [
+     0.6556297019541478,
+     0.894370298045852
+    ]
+   },
+   "error only mid-generation|one-step|25": {
+    "n_paths": 31,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|fluctuation|25": {
+    "n_paths": 25,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|Bessel drift, no gradient|25": {
+    "n_paths": 31,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|Bessel drift|25": {
+    "n_paths": 25,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|calibration|25": {
+    "n_paths": 35,
+    "rate": 0.4117647058823529,
+    "diff": 0.5882352941176471,
+    "ci": [
+     0.48360758721016833,
+     0.6928630010251259
+    ]
+   },
+   "error only mid-generation|Bessel minimum|25": {
+    "n_paths": 31,
+    "rate": 0.2916666666666667,
+    "diff": 0.7083333333333333,
+    "ci": [
+     0.6174084622807663,
+     0.7992582043859002
+    ]
+   },
+   "error only mid-generation|one-step|50": {
+    "n_paths": 62,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|fluctuation|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|Bessel drift, no gradient|50": {
+    "n_paths": 62,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|Bessel drift|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|calibration|50": {
+    "n_paths": 71,
+    "rate": 0.9047619047619048,
+    "diff": 0.09523809523809523,
+    "ci": [
+     0.006460386991703329,
+     0.18401580348448715
+    ]
+   },
+   "error only mid-generation|Bessel minimum|50": {
+    "n_paths": 62,
+    "rate": 0.3333333333333333,
+    "diff": 0.6666666666666667,
+    "ci": [
+     0.5333055584484715,
+     0.800027774884862
+    ]
+   },
+   "sign flips (over early, under late)|one-step|25": {
+    "n_paths": 31,
+    "rate": 1.0,
+    "diff": -0.01666666666666672,
+    "ci": [
+     -0.03957218920955939,
+     0.006238855876225958
+    ]
+   },
+   "sign flips (over early, under late)|fluctuation|25": {
+    "n_paths": 25,
+    "rate": 1.0,
+    "diff": -0.01666666666666672,
+    "ci": [
+     -0.03957218920955939,
+     0.006238855876225958
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|25": {
+    "n_paths": 31,
+    "rate": 1.0,
+    "diff": -0.01666666666666672,
+    "ci": [
+     -0.03957218920955939,
+     0.006238855876225958
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift|25": {
+    "n_paths": 25,
+    "rate": 0.9833333333333333,
+    "diff": 0.0,
+    "ci": [
+     -0.032393300633401484,
+     0.032393300633401484
+    ]
+   },
+   "sign flips (over early, under late)|calibration|25": {
+    "n_paths": 35,
+    "rate": 0.023529411764705882,
+    "diff": 0.9598039215686274,
+    "ci": [
+     0.9202683675448936,
+     0.9993394755923611
+    ]
+   },
+   "sign flips (over early, under late)|Bessel minimum|25": {
+    "n_paths": 31,
+    "rate": 0.20833333333333334,
+    "diff": 0.7749999999999999,
+    "ci": [
+     0.6905924527795186,
+     0.8594075472204812
+    ]
+   },
+   "sign flips (over early, under late)|one-step|50": {
+    "n_paths": 62,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sign flips (over early, under late)|fluctuation|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|50": {
+    "n_paths": 62,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sign flips (over early, under late)|calibration|50": {
+    "n_paths": 71,
+    "rate": 0.09523809523809523,
+    "diff": 0.9047619047619048,
+    "ci": [
+     0.8159841965155129,
+     0.9935396130082966
+    ]
+   },
+   "sign flips (over early, under late)|Bessel minimum|50": {
+    "n_paths": 62,
+    "rate": 0.1875,
+    "diff": 0.8125,
+    "ci": [
+     0.7020799921889154,
+     0.9229200078110846
+    ]
+   },
+   "small values, big gradients|one-step|25": {
+    "n_paths": 31,
+    "rate": 0.041666666666666664,
+    "diff": 0.9583333333333334,
+    "ci": [
+     0.9183597454097872,
+     0.9983069212568796
+    ]
+   },
+   "small values, big gradients|fluctuation|25": {
+    "n_paths": 25,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "small values, big gradients|Bessel drift, no gradient|25": {
+    "n_paths": 31,
+    "rate": 0.13541666666666666,
+    "diff": 0.8645833333333334,
+    "ci": [
+     0.796135462374675,
+     0.9330312042919917
+    ]
+   },
+   "small values, big gradients|Bessel drift|25": {
+    "n_paths": 25,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "small values, big gradients|calibration|25": {
+    "n_paths": 35,
+    "rate": 0.011764705882352941,
+    "diff": 0.9882352941176471,
+    "ci": [
+     0.965312512032341,
+     1.0111580762029533
+    ]
+   },
+   "small values, big gradients|Bessel minimum|25": {
+    "n_paths": 31,
+    "rate": 0.052083333333333336,
+    "diff": 0.9479166666666666,
+    "ci": [
+     0.9034683907358997,
+     0.9923649425974336
+    ]
+   },
+   "small values, big gradients|one-step|50": {
+    "n_paths": 62,
+    "rate": 0.020833333333333332,
+    "diff": 0.9791666666666666,
+    "ci": [
+     0.9387609192871627,
+     1.0195724140461706
+    ]
+   },
+   "small values, big gradients|fluctuation|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "small values, big gradients|Bessel drift, no gradient|50": {
+    "n_paths": 62,
+    "rate": 0.375,
+    "diff": 0.625,
+    "ci": [
+     0.4880408363781379,
+     0.7619591636218621
+    ]
+   },
+   "small values, big gradients|Bessel drift|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "small values, big gradients|calibration|50": {
+    "n_paths": 71,
+    "rate": 0.0,
+    "diff": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "small values, big gradients|Bessel minimum|50": {
+    "n_paths": 62,
+    "rate": 0.041666666666666664,
+    "diff": 0.9583333333333334,
+    "ci": [
+     0.901802143155141,
+     1.014864523511526
+    ]
+   }
+  },
+  "min_info": {
+   "honest": {
+    "paths_reaching_level": 1.0,
+    "spoiled_share_of_watched_steps": 0.0,
+    "spoiled_share_of_watched_clock": 0.0,
+    "min_inside_spoiled": 0.0,
+    "mean_watched_steps": 475.76533333333333
+   },
+   "overconfident (x1.25 logits)": {
+    "paths_reaching_level": 1.0,
+    "spoiled_share_of_watched_steps": 1.0,
+    "spoiled_share_of_watched_clock": 1.0,
+    "min_inside_spoiled": 1.0,
+    "mean_watched_steps": 456.7746666666667
+   },
+   "error only mid-generation": {
+    "paths_reaching_level": 1.0,
+    "spoiled_share_of_watched_steps": 0.13119572712504238,
+    "spoiled_share_of_watched_clock": 0.730008249947011,
+    "min_inside_spoiled": 0.424,
+    "mean_watched_steps": 456.336
+   },
+   "sign flips (over early, under late)": {
+    "paths_reaching_level": 1.0,
+    "spoiled_share_of_watched_steps": 1.0,
+    "spoiled_share_of_watched_clock": 1.0,
+    "min_inside_spoiled": 1.0,
+    "mean_watched_steps": 461.3063333333333
+   },
+   "small values, big gradients": {
+    "paths_reaching_level": 1.0,
+    "spoiled_share_of_watched_steps": 1.0,
+    "spoiled_share_of_watched_clock": 1.0,
+    "min_inside_spoiled": 1.0,
+    "mean_watched_steps": 475.71566666666666
+   }
+  }
+ },
+ "B": {
+  "cost": {
+   "one-step": 1560.0,
+   "fluctuation": 1560.0,
+   "Bessel drift, no gradient": 1420.0,
+   "Bessel drift": 1420.0,
+   "Bessel minimum": 1420.0
+  },
+  "sizes": {
+   "one-step": [
+    23,
+    25,
+    46,
+    50
+   ],
+   "fluctuation": [
+    23,
+    25,
+    46,
+    50
+   ],
+   "Bessel drift, no gradient": [
+    25,
+    50
+   ],
+   "Bessel drift": [
+    25,
+    50
+   ],
+   "Bessel minimum": [
+    25,
+    50
+   ]
+  },
+  "thr": {
+   "one-step|23": 1.7374703545648247,
+   "one-step|25": 1.6728506067569986,
+   "one-step|46": 1.761137279228144,
+   "one-step|50": 1.7922910950836892,
+   "fluctuation|23": 2.174349730565426,
+   "fluctuation|25": 2.2449880937571085,
+   "fluctuation|46": 2.2961681827776546,
+   "fluctuation|50": 2.654921535697237,
+   "Bessel drift, no gradient|25": 1.7754551410074213,
+   "Bessel drift, no gradient|50": 1.86880819877771,
+   "Bessel drift|25": 1.7191376487004681,
+   "Bessel drift|50": 1.8455534777990799,
+   "Bessel minimum|25": 0.2826799179087645,
+   "Bessel minimum|50": 0.23055928041366877
+  },
+  "fpr": {
+   "honest|one-step|23": {
+    "took_place": 1.0,
+    "n_groups": 130,
+    "rate": 0.06153846153846154,
+    "ci": [
+     0.0315089074737391,
+     0.11673797540871297
+    ]
+   },
+   "honest|one-step|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.075,
+    "ci": [
+     0.039956662006448734,
+     0.13641056839109136
+    ]
+   },
+   "honest|one-step|46": {
+    "took_place": 1.0,
+    "n_groups": 65,
+    "rate": 0.07692307692307693,
+    "ci": [
+     0.03330301045885137,
+     0.16776146218559615
+    ]
+   },
+   "honest|one-step|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.009189126490150246,
+     0.11363987528925378
+    ]
+   },
+   "honest|fluctuation|23": {
+    "took_place": 1.0,
+    "n_groups": 130,
+    "rate": 0.038461538461538464,
+    "ci": [
+     0.016538182454457935,
+     0.08687958900075479
+    ]
+   },
+   "honest|fluctuation|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.013037340166920576,
+     0.0825815794852803
+    ]
+   },
+   "honest|fluctuation|46": {
+    "took_place": 1.0,
+    "n_groups": 65,
+    "rate": 0.015384615384615385,
+    "ci": [
+     0.002720874527486622,
+     0.08213479413797146
+    ]
+   },
+   "honest|fluctuation|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.0,
+    "ci": [
+     -6.938893903907228e-18,
+     0.06017393047793289
+    ]
+   },
+   "honest|Bessel drift, no gradient|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.041666666666666664,
+    "ci": [
+     0.017926452505837805,
+     0.0938421292954309
+    ]
+   },
+   "honest|Bessel drift, no gradient|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.0,
+    "ci": [
+     -6.938893903907228e-18,
+     0.06017393047793289
+    ]
+   },
+   "honest|Bessel drift|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.075,
+    "ci": [
+     0.039956662006448734,
+     0.13641056839109136
+    ]
+   },
+   "honest|Bessel drift|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.009189126490150246,
+     0.11363987528925378
+    ]
+   },
+   "honest|Bessel minimum|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.075,
+    "ci": [
+     0.039956662006448734,
+     0.13641056839109136
+    ]
+   },
+   "honest|Bessel minimum|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.05,
+    "ci": [
+     0.01714919117914121,
+     0.13700734625099836
+    ]
+   }
+  },
+  "power": {
+   "overconfident (x1.25 logits)|one-step|23": {
+    "took_place": 1.0,
+    "n_groups": 130,
+    "rate": 0.6384615384615384,
+    "ci": [
+     0.5529939829593464,
+     0.7159806856040896
+    ]
+   },
+   "error only mid-generation|one-step|23": {
+    "took_place": 1.0,
+    "n_groups": 130,
+    "rate": 0.9923076923076923,
+    "ci": [
+     0.9577135163674926,
+     0.9986408607469472
+    ]
+   },
+   "sign flips (over early, under late)|one-step|23": {
+    "took_place": 1.0,
+    "n_groups": 130,
+    "rate": 0.9846153846153847,
+    "ci": [
+     0.9456404572030683,
+     0.9957708827689584
+    ]
+   },
+   "small values, big gradients|one-step|23": {
+    "took_place": 1.0,
+    "n_groups": 130,
+    "rate": 0.06153846153846154,
+    "ci": [
+     0.0315089074737391,
+     0.11673797540871297
+    ]
+   },
+   "overconfident (x1.25 logits)|one-step|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.7083333333333334,
+    "ci": [
+     0.6215559807865156,
+     0.7821855729401805
+    ]
+   },
+   "error only mid-generation|one-step|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "sign flips (over early, under late)|one-step|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.9916666666666667,
+    "ci": [
+     0.9543025846256777,
+     0.9985274821693252
+    ]
+   },
+   "small values, big gradients|one-step|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.125,
+    "ci": [
+     0.07723428880969682,
+     0.19603091448225032
+    ]
+   },
+   "overconfident (x1.25 logits)|one-step|46": {
+    "took_place": 1.0,
+    "n_groups": 65,
+    "rate": 0.8153846153846154,
+    "ci": [
+     0.7044577741729509,
+     0.8911123462193701
+    ]
+   },
+   "error only mid-generation|one-step|46": {
+    "took_place": 1.0,
+    "n_groups": 65,
+    "rate": 1.0,
+    "ci": [
+     0.9441965323292892,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|one-step|46": {
+    "took_place": 1.0,
+    "n_groups": 65,
+    "rate": 1.0,
+    "ci": [
+     0.9441965323292892,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|one-step|46": {
+    "took_place": 1.0,
+    "n_groups": 65,
+    "rate": 0.07692307692307693,
+    "ci": [
+     0.03330301045885137,
+     0.16776146218559615
+    ]
+   },
+   "overconfident (x1.25 logits)|one-step|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.85,
+    "ci": [
+     0.7388517410884038,
+     0.9190265075770431
+    ]
+   },
+   "error only mid-generation|one-step|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|one-step|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|one-step|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.06666666666666667,
+    "ci": [
+     0.02622827414319792,
+     0.15925579893767722
+    ]
+   },
+   "overconfident (x1.25 logits)|fluctuation|23": {
+    "took_place": 1.0,
+    "n_groups": 130,
+    "rate": 0.25384615384615383,
+    "ci": [
+     0.18684099802228094,
+     0.33498181342049915
+    ]
+   },
+   "error only mid-generation|fluctuation|23": {
+    "took_place": 1.0,
+    "n_groups": 130,
+    "rate": 1.0,
+    "ci": [
+     0.9712974142568529,
+     1.0
+    ]
+   },
+   "sign flips (over early, under late)|fluctuation|23": {
+    "took_place": 1.0,
+    "n_groups": 130,
+    "rate": 1.0,
+    "ci": [
+     0.9712974142568529,
+     1.0
+    ]
+   },
+   "small values, big gradients|fluctuation|23": {
+    "took_place": 1.0,
+    "n_groups": 130,
+    "rate": 1.0,
+    "ci": [
+     0.9712974142568529,
+     1.0
+    ]
+   },
+   "overconfident (x1.25 logits)|fluctuation|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.325,
+    "ci": [
+     0.24775726408835433,
+     0.41309983078122114
+    ]
+   },
+   "error only mid-generation|fluctuation|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "sign flips (over early, under late)|fluctuation|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "small values, big gradients|fluctuation|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "overconfident (x1.25 logits)|fluctuation|46": {
+    "took_place": 1.0,
+    "n_groups": 65,
+    "rate": 0.49230769230769234,
+    "ci": [
+     0.37463636042469284,
+     0.6108375390779336
+    ]
+   },
+   "error only mid-generation|fluctuation|46": {
+    "took_place": 1.0,
+    "n_groups": 65,
+    "rate": 1.0,
+    "ci": [
+     0.9441965323292892,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|fluctuation|46": {
+    "took_place": 1.0,
+    "n_groups": 65,
+    "rate": 1.0,
+    "ci": [
+     0.9441965323292892,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|fluctuation|46": {
+    "took_place": 1.0,
+    "n_groups": 65,
+    "rate": 1.0,
+    "ci": [
+     0.9441965323292892,
+     0.9999999999999999
+    ]
+   },
+   "overconfident (x1.25 logits)|fluctuation|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.38333333333333336,
+    "ci": [
+     0.2708808958488824,
+     0.5098263545959686
+    ]
+   },
+   "error only mid-generation|fluctuation|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|fluctuation|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|fluctuation|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.7083333333333334,
+    "ci": [
+     0.6215559807865156,
+     0.7821855729401805
+    ]
+   },
+   "error only mid-generation|Bessel drift, no gradient|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.9916666666666667,
+    "ci": [
+     0.9543025846256777,
+     0.9985274821693252
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "small values, big gradients|Bessel drift, no gradient|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.5916666666666667,
+    "ci": [
+     0.5022061864748179,
+     0.6754400971649285
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.8333333333333334,
+    "ci": [
+     0.7196814850279217,
+     0.9068692279867897
+    ]
+   },
+   "error only mid-generation|Bessel drift, no gradient|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|Bessel drift, no gradient|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.8666666666666667,
+    "ci": [
+     0.7583460540992789,
+     0.9308597302169036
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.7083333333333334,
+    "ci": [
+     0.6215559807865156,
+     0.7821855729401805
+    ]
+   },
+   "error only mid-generation|Bessel drift|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.9916666666666667,
+    "ci": [
+     0.9543025846256777,
+     0.9985274821693252
+    ]
+   },
+   "small values, big gradients|Bessel drift|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 1.0,
+    "ci": [
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.8333333333333334,
+    "ci": [
+     0.7196814850279217,
+     0.9068692279867897
+    ]
+   },
+   "error only mid-generation|Bessel drift|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "small values, big gradients|Bessel drift|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 1.0,
+    "ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.075,
+    "ci": [
+     0.039956662006448734,
+     0.13641056839109136
+    ]
+   },
+   "error only mid-generation|Bessel minimum|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.075,
+    "ci": [
+     0.039956662006448734,
+     0.13641056839109136
+    ]
+   },
+   "sign flips (over early, under late)|Bessel minimum|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.075,
+    "ci": [
+     0.039956662006448734,
+     0.13641056839109136
+    ]
+   },
+   "small values, big gradients|Bessel minimum|25": {
+    "took_place": 1.0,
+    "n_groups": 120,
+    "rate": 0.075,
+    "ci": [
+     0.039956662006448734,
+     0.13641056839109136
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.009189126490150246,
+     0.11363987528925378
+    ]
+   },
+   "error only mid-generation|Bessel minimum|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.06666666666666667,
+    "ci": [
+     0.02622827414319792,
+     0.15925579893767722
+    ]
+   },
+   "sign flips (over early, under late)|Bessel minimum|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.009189126490150246,
+     0.11363987528925378
+    ]
+   },
+   "small values, big gradients|Bessel minimum|50": {
+    "took_place": 1.0,
+    "n_groups": 60,
+    "rate": 0.03333333333333333,
+    "ci": [
+     0.009189126490150246,
+     0.11363987528925378
+    ]
+   }
+  },
+  "diff": {
+   "overconfident (x1.25 logits)|one-step|25": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|fluctuation|25": {
+    "diff": 0.38333333333333336,
+    "ci": [
+     0.275,
+     0.5
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|25": {
+    "diff": 0.0,
+    "ci": [
+     -0.04187499999999999,
+     0.05
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|25": {
+    "diff": 0.6333333333333333,
+    "ci": [
+     0.5333333333333333,
+     0.725
+    ],
+    "groups": 120
+   },
+   "overconfident (x1.25 logits)|one-step|50": {
+    "diff": -0.016666666666666666,
+    "ci": [
+     -0.05,
+     0.0
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|fluctuation|50": {
+    "diff": 0.45,
+    "ci": [
+     0.31666666666666665,
+     0.6
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|50": {
+    "diff": 0.0,
+    "ci": [
+     -0.06666666666666667,
+     0.06666666666666667
+    ],
+    "groups": 60
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|50": {
+    "diff": 0.8,
+    "ci": [
+     0.7,
+     0.9
+    ],
+    "groups": 60
+   },
+   "error only mid-generation|one-step|25": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 120
+   },
+   "error only mid-generation|fluctuation|25": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 120
+   },
+   "error only mid-generation|Bessel drift, no gradient|25": {
+    "diff": 0.008333333333333333,
+    "ci": [
+     0.0,
+     0.025
+    ],
+    "groups": 120
+   },
+   "error only mid-generation|Bessel minimum|25": {
+    "diff": 0.925,
+    "ci": [
+     0.875,
+     0.9668749999999988
+    ],
+    "groups": 120
+   },
+   "error only mid-generation|one-step|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "error only mid-generation|fluctuation|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "error only mid-generation|Bessel drift, no gradient|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "error only mid-generation|Bessel minimum|50": {
+    "diff": 0.9333333333333333,
+    "ci": [
+     0.8666666666666667,
+     0.9833333333333333
+    ],
+    "groups": 60
+   },
+   "sign flips (over early, under late)|one-step|25": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 120
+   },
+   "sign flips (over early, under late)|fluctuation|25": {
+    "diff": -0.008333333333333333,
+    "ci": [
+     -0.025,
+     0.0
+    ],
+    "groups": 120
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|25": {
+    "diff": -0.008333333333333333,
+    "ci": [
+     -0.025,
+     0.0
+    ],
+    "groups": 120
+   },
+   "sign flips (over early, under late)|Bessel minimum|25": {
+    "diff": 0.9166666666666666,
+    "ci": [
+     0.8666666666666667,
+     0.9585416666666655
+    ],
+    "groups": 120
+   },
+   "sign flips (over early, under late)|one-step|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "sign flips (over early, under late)|fluctuation|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "sign flips (over early, under late)|Bessel minimum|50": {
+    "diff": 0.9666666666666667,
+    "ci": [
+     0.9166666666666666,
+     1.0
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|one-step|25": {
+    "diff": 0.875,
+    "ci": [
+     0.8166666666666667,
+     0.9333333333333333
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|fluctuation|25": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|Bessel drift, no gradient|25": {
+    "diff": 0.4083333333333333,
+    "ci": [
+     0.325,
+     0.49166666666666664
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|Bessel minimum|25": {
+    "diff": 0.925,
+    "ci": [
+     0.875,
+     0.9666666666666667
+    ],
+    "groups": 120
+   },
+   "small values, big gradients|one-step|50": {
+    "diff": 0.9333333333333333,
+    "ci": [
+     0.8666666666666667,
+     0.9833333333333333
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|fluctuation|50": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|Bessel drift, no gradient|50": {
+    "diff": 0.13333333333333333,
+    "ci": [
+     0.05,
+     0.23333333333333334
+    ],
+    "groups": 60
+   },
+   "small values, big gradients|Bessel minimum|50": {
+    "diff": 0.9666666666666667,
+    "ci": [
+     0.9166666666666666,
+     1.0
+    ],
+    "groups": 60
+   }
+  },
+  "equal": {
+   "overconfident (x1.25 logits)|one-step|25": {
+    "n_paths": 23,
+    "rate": 0.6384615384615384,
+    "diff": 0.06987179487179496,
+    "ci": [
+     -0.046037749993979915,
+     0.18578133973756983
+    ]
+   },
+   "overconfident (x1.25 logits)|fluctuation|25": {
+    "n_paths": 23,
+    "rate": 0.25384615384615383,
+    "diff": 0.45448717948717954,
+    "ci": [
+     0.34398366717956025,
+     0.5649906917947989
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|25": {
+    "n_paths": 25,
+    "rate": 0.7083333333333334,
+    "diff": 0.0,
+    "ci": [
+     -0.11501187539328919,
+     0.11501187539328919
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift|25": {
+    "n_paths": 25,
+    "rate": 0.7083333333333334,
+    "diff": 0.0,
+    "ci": [
+     -0.11501187539328919,
+     0.11501187539328919
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|25": {
+    "n_paths": 25,
+    "rate": 0.075,
+    "diff": 0.6333333333333334,
+    "ci": [
+     0.5393397657835232,
+     0.7273269008831437
+    ]
+   },
+   "overconfident (x1.25 logits)|one-step|50": {
+    "n_paths": 46,
+    "rate": 0.8153846153846154,
+    "diff": 0.017948717948717996,
+    "ci": [
+     -0.1154278075492251,
+     0.1513252434466611
+    ]
+   },
+   "overconfident (x1.25 logits)|fluctuation|50": {
+    "n_paths": 46,
+    "rate": 0.49230769230769234,
+    "diff": 0.34102564102564104,
+    "ci": [
+     0.1871930044509406,
+     0.4948582776003415
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift, no gradient|50": {
+    "n_paths": 50,
+    "rate": 0.8333333333333334,
+    "diff": 0.0,
+    "ci": [
+     -0.13336110821819522,
+     0.13336110821819522
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel drift|50": {
+    "n_paths": 50,
+    "rate": 0.8333333333333334,
+    "diff": 0.0,
+    "ci": [
+     -0.13336110821819522,
+     0.13336110821819522
+    ]
+   },
+   "overconfident (x1.25 logits)|Bessel minimum|50": {
+    "n_paths": 50,
+    "rate": 0.03333333333333333,
+    "diff": 0.8,
+    "ci": [
+     0.6953306440543648,
+     0.9046693559456352
+    ]
+   },
+   "error only mid-generation|one-step|25": {
+    "n_paths": 23,
+    "rate": 0.9923076923076923,
+    "diff": 0.007692307692307665,
+    "ci": [
+     -0.007326515272251909,
+     0.022711130656867237
+    ]
+   },
+   "error only mid-generation|fluctuation|25": {
+    "n_paths": 23,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|Bessel drift, no gradient|25": {
+    "n_paths": 25,
+    "rate": 0.9916666666666667,
+    "diff": 0.008333333333333304,
+    "ci": [
+     -0.007931802068182073,
+     0.02459846873484868
+    ]
+   },
+   "error only mid-generation|Bessel drift|25": {
+    "n_paths": 25,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|Bessel minimum|25": {
+    "n_paths": 25,
+    "rate": 0.075,
+    "diff": 0.925,
+    "ci": [
+     0.8778733090489053,
+     0.9721266909510948
+    ]
+   },
+   "error only mid-generation|one-step|50": {
+    "n_paths": 46,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|fluctuation|50": {
+    "n_paths": 46,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|Bessel drift, no gradient|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|Bessel drift|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "error only mid-generation|Bessel minimum|50": {
+    "n_paths": 50,
+    "rate": 0.06666666666666667,
+    "diff": 0.9333333333333333,
+    "ci": [
+     0.8702153368388194,
+     0.9964513298278473
+    ]
+   },
+   "sign flips (over early, under late)|one-step|25": {
+    "n_paths": 23,
+    "rate": 0.9846153846153847,
+    "diff": 0.007051282051282026,
+    "ci": [
+     -0.01963556084288302,
+     0.033738124945447076
+    ]
+   },
+   "sign flips (over early, under late)|fluctuation|25": {
+    "n_paths": 23,
+    "rate": 1.0,
+    "diff": -0.008333333333333304,
+    "ci": [
+     -0.02459846873484868,
+     0.007931802068182073
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|25": {
+    "n_paths": 25,
+    "rate": 1.0,
+    "diff": -0.008333333333333304,
+    "ci": [
+     -0.02459846873484868,
+     0.007931802068182073
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift|25": {
+    "n_paths": 25,
+    "rate": 0.9916666666666667,
+    "diff": 0.0,
+    "ci": [
+     -0.0230023750786578,
+     0.0230023750786578
+    ]
+   },
+   "sign flips (over early, under late)|Bessel minimum|25": {
+    "n_paths": 25,
+    "rate": 0.075,
+    "diff": 0.9166666666666667,
+    "ci": [
+     0.8668120818260563,
+     0.9665212515072772
+    ]
+   },
+   "sign flips (over early, under late)|one-step|50": {
+    "n_paths": 46,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sign flips (over early, under late)|fluctuation|50": {
+    "n_paths": 46,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift, no gradient|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sign flips (over early, under late)|Bessel drift|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sign flips (over early, under late)|Bessel minimum|50": {
+    "n_paths": 50,
+    "rate": 0.03333333333333333,
+    "diff": 0.9666666666666667,
+    "ci": [
+     0.9212455099059513,
+     1.012087823427382
+    ]
+   },
+   "small values, big gradients|one-step|25": {
+    "n_paths": 23,
+    "rate": 0.06153846153846154,
+    "diff": 0.9384615384615385,
+    "ci": [
+     0.8971505152687804,
+     0.9797725616542965
+    ]
+   },
+   "small values, big gradients|fluctuation|25": {
+    "n_paths": 23,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "small values, big gradients|Bessel drift, no gradient|25": {
+    "n_paths": 25,
+    "rate": 0.5916666666666667,
+    "diff": 0.4083333333333333,
+    "ci": [
+     0.3203882799908775,
+     0.49627838667578916
+    ]
+   },
+   "small values, big gradients|Bessel drift|25": {
+    "n_paths": 25,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "small values, big gradients|Bessel minimum|25": {
+    "n_paths": 25,
+    "rate": 0.075,
+    "diff": 0.925,
+    "ci": [
+     0.8778733090489053,
+     0.9721266909510948
+    ]
+   },
+   "small values, big gradients|one-step|50": {
+    "n_paths": 46,
+    "rate": 0.07692307692307693,
+    "diff": 0.9230769230769231,
+    "ci": [
+     0.8582960698561252,
+     0.9878577762977211
+    ]
+   },
+   "small values, big gradients|fluctuation|50": {
+    "n_paths": 46,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "small values, big gradients|Bessel drift, no gradient|50": {
+    "n_paths": 50,
+    "rate": 0.8666666666666667,
+    "diff": 0.1333333333333333,
+    "ci": [
+     0.04731800308902723,
+     0.21934866357763938
+    ]
+   },
+   "small values, big gradients|Bessel drift|50": {
+    "n_paths": 50,
+    "rate": 1.0,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "small values, big gradients|Bessel minimum|50": {
+    "n_paths": 50,
+    "rate": 0.03333333333333333,
+    "diff": 0.9666666666666667,
+    "ci": [
+     0.9212455099059513,
+     1.012087823427382
+    ]
+   }
+  },
+  "min_info": {
+   "honest": {
+    "paths_reaching_level": 1.0,
+    "spoiled_share_of_watched_steps": 0.0,
+    "spoiled_share_of_watched_clock": 0.0,
+    "min_inside_spoiled": 0.0,
+    "mean_watched_steps": 408.881
+   },
+   "overconfident (x1.25 logits)": {
+    "paths_reaching_level": 1.0,
+    "spoiled_share_of_watched_steps": 1.0,
+    "spoiled_share_of_watched_clock": 1.0,
+    "min_inside_spoiled": 1.0,
+    "mean_watched_steps": 377.207
+   },
+   "error only mid-generation": {
+    "paths_reaching_level": 1.0,
+    "spoiled_share_of_watched_steps": 0.02785850497742461,
+    "spoiled_share_of_watched_clock": 0.37854694041336867,
+    "min_inside_spoiled": 0.06333333333333334,
+    "mean_watched_steps": 393.644
+   },
+   "sign flips (over early, under late)": {
+    "paths_reaching_level": 1.0,
+    "spoiled_share_of_watched_steps": 1.0,
+    "spoiled_share_of_watched_clock": 1.0,
+    "min_inside_spoiled": 1.0,
+    "mean_watched_steps": 377.4956666666667
+   },
+   "small values, big gradients": {
+    "paths_reaching_level": 1.0,
+    "spoiled_share_of_watched_steps": 1.0,
+    "spoiled_share_of_watched_clock": 1.0,
+    "min_inside_spoiled": 1.0,
+    "mean_watched_steps": 408.92566666666664
+   }
+  }
+ }
+}

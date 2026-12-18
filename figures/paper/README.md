@@ -1,5 +1,7 @@
 # Reproducing the illustrations
 
+For the fixed-class paths, the curves of drift per unit of clock time and the original detector comparisons, see [the appendix figures](appendix/README.md).
+
 For the 25 paths in the talk, the clock itself and the direct restart experiment, see [the original panels and their inputs](talk/README.md).
 
 Run [paper_figures.ipynb](../../notebooks/paper_figures.ipynb). Sections 1–4 have the original PNGs here, taken directly from the final saved outputs of the supplied plotting notebook. The portable edition uses standard Matplotlib styling and saves new images under `runs/`. Section 5 generated the additional comparison below.

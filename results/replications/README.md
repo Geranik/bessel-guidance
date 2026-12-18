@@ -22,14 +22,19 @@ Each `pca_fit.npz` records the first 40 rows of `Vt`, the component log weights,
 
 ## Grid and detector checks
 
-Two additional runs used the OpenBLAS environment above and the local MNIST training split. Each script ran in a separate process and fitted its own mixture. Section 20 of the [MNIST notebook](../../notebooks/MNIST.ipynb) reads the saved JSON files. All original Colab measurements remain in their own folders.
+Three additional runs used the OpenBLAS environment above and the local MNIST training split. Each script ran in a separate process and fitted its own mixture. Section 20 of the [MNIST notebook](../../notebooks/MNIST.ipynb) reads the grid and combined-test JSON files. All original Colab measurements remain in their own folders.
 
 | Script | Measurements | Plots |
 | --- | --- | --- |
 | [Grid refinement v2](../../src/cell_exp1b_steps_v2.py) | [Forecasts, observed exits and final step](openblas/results_exp1b_steps.json) | [Forecast errors](openblas/exp1b_error_vs_step.png), [local drift](openblas/exp1b_local_kappa.png) |
+| [Individual checks](../../src/cell_exp2b_detect.py) | [False alarms, detection rates and paired differences](openblas/results_exp2b_detect.json) | [Without guidance](openblas/exp2b_A.png), [with guidance](openblas/exp2b_B.png) |
 | [Combined tests v2](../../src/cell_exp2c_union_v2.py) | [Group results and paired intervals](openblas/results_exp2c_union.json) | [Differences in detection rates](openblas/exp2c_union.png) |
 
 For 4,000 steps, w = 2 and m = 0.2, the original raw forecast error is +0.045. The repeat gives +0.011 with a 95% interval from −0.016 to +0.038. The exit-level calculation uses observed outcomes. In this calculation we apply the scale function before averaging. The local drift plot uses squared probability changes as a proxy for the clock.
+
+The [original detector plots](../../figures/paper/appendix/README.md) show differences in detection rates before matching false alarm rates. In the OpenBLAS repeat, each check used the 95th percentile on groups drawn from 2,000 unperturbed paths. With no guidance, drift and fluctuation each flagged all 120 groups of 25 paths with the sine perturbation. Calibration flagged 7. With guidance at weight 2, drift and fluctuation each flagged all 120 groups and the one-step check flagged 15. In this repeat, false alarm rates on the test groups ranged from 0% to 8.3% across both settings and group sizes. The [extended detection output](openblas/results_exp2b_detect.json) stores rates by group size under each of the four perturbations.
+
+In the combined-test experiment, the thresholds were reset to target 5% false alarms. In the guided sine experiment, drift and the pair each flagged all 120 groups of 25 paths. The one-step check flagged 9. These counts use the matched thresholds in the paired comparison with the same group size.
 
 For logits multiplied by 1.25 at w = 2, the drift and combined checks flag 60.0% and 55.8% of 120 groups of 25 paths. The 95% paired interval for the difference includes zero. These rates use the second set of thresholds, chosen to target 5% false alarms. The cost estimates use assumptions about the cost of evaluating the classifier and its gradient.
 
@@ -37,7 +42,7 @@ To run these checks from the repository root with an existing MNIST training set
 
 ```bash
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MPLBACKEND=Agg
-for script in cell_exp1b_steps_v2 cell_exp2c_union_v2
+for script in cell_exp1b_steps_v2 cell_exp2b_detect cell_exp2c_union_v2
 do
   python - "$script" <<'PY'
 import os
